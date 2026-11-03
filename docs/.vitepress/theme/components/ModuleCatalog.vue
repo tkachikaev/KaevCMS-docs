@@ -26,6 +26,38 @@ const modules = [
     }
   },
   {
+    id: 'shop', version: '1.0.6', sourceOnly: true,
+    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1e3b2148f557421fcae6eb5c1151fbae82896512/modules/shop/assets/module.webp',
+    ru: {
+      name: 'Магазин',
+      description: 'Разделы с игровыми предметами и комплектами. Игрок покупает за монеты CMS и получает предметы в веб-инвентарь.',
+      example: 'Продавать оружие, броню и готовые наборы за монеты сайта.',
+      short: 'Товары и комплекты за монеты CMS'
+    },
+    en: {
+      name: 'Shop',
+      description: 'Game item and bundle catalog. Players pay with CMS wallet coins and receive their purchases in Web Inventory.',
+      example: 'Sell weapons, armor and item bundles for website coins.',
+      short: 'Items and bundles for wallet coins'
+    }
+  },
+  {
+    id: 'referrals', version: '1.0.1', sourceOnly: true,
+    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1e3b2148f557421fcae6eb5c1151fbae82896512/modules/referrals/assets/module.webp',
+    ru: {
+      name: 'Реферальная система',
+      description: 'Персональные ссылки для приглашения друзей. Подарки за уровни персонажей приглашённого игрока поступают в веб-инвентарь.',
+      example: 'Поощрять игроков за друзей, достигших заданных уровней.',
+      short: 'Приглашения друзей и награды за уровни'
+    },
+    en: {
+      name: 'Referrals',
+      description: 'Personal invitation links with item rewards for character-level milestones reached by invited friends.',
+      example: 'Reward players when their invited friends reach level milestones.',
+      short: 'Friend invites and level-based rewards'
+    }
+  },
+  {
     id: 'promo-codes', version: '1.4.3',
     ru: {
       name: 'Промокоды',
@@ -73,7 +105,7 @@ const modules = [
 ]
 
 const localized = item => item[ru.value ? 'ru' : 'en']
-const iconSrc = item => withBase(`/modules/${item.id}.webp`)
+const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
 </script>
 
 <template>
@@ -87,6 +119,7 @@ const iconSrc = item => withBase(`/modules/${item.id}.webp`)
             <div class="module-card__meta">
               <span class="module-version">v{{ item.version }}</span>
               <span class="module-badge">{{ labels.free }}</span>
+              <span v-if="item.sourceOnly" class="module-availability">{{ ru ? 'В исходниках · CMS 0.57+' : 'Source only · CMS 0.57+' }}</span>
             </div>
           </div>
         </div>
@@ -118,7 +151,7 @@ const iconSrc = item => withBase(`/modules/${item.id}.webp`)
               </span>
             </td>
             <td>{{ localized(item).short }}</td>
-            <td class="module-table__version">{{ item.version }}</td>
+            <td class="module-table__version">{{ item.version }}<small v-if="item.sourceOnly" class="module-availability"> · main</small></td>
             <td><span class="module-badge">{{ labels.free }}</span></td>
           </tr>
         </tbody>
@@ -128,6 +161,7 @@ const iconSrc = item => withBase(`/modules/${item.id}.webp`)
 </template>
 
 <style scoped>
+.module-availability { font-size: 11px; font-weight: 500; color: var(--vp-c-text-3); white-space: normal; }
 .module-card__docs { margin: 0.5rem 0 0; font-weight: 600; }
 .module-card__docs a { color: var(--vp-c-brand-1); }
 .module-card__docs a:hover { text-decoration: underline; }

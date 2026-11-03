@@ -149,6 +149,22 @@ const ruSidebar = [
             ]
           },
           {
+            "text": "Магазин",
+            "link": "/guide/shop",
+            "collapsed": true,
+            "items": [
+              { "text": "Создание товаров", "link": "/guide/shop-products" }
+            ]
+          },
+          {
+            "text": "Реферальная система",
+            "link": "/guide/referrals",
+            "collapsed": true,
+            "items": [
+              { "text": "Настройка наград", "link": "/guide/referrals-rewards" }
+            ]
+          },
+          {
             "text": "Промокоды",
             "link": "/guide/promo-codes",
             "collapsed": true,
@@ -354,6 +370,22 @@ const enSidebar = [
                 "text": "Coin exchange",
                 "link": "/en/guide/donations-exchange"
               }
+            ]
+          },
+          {
+            "text": "Shop",
+            "link": "/en/guide/shop",
+            "collapsed": true,
+            "items": [
+              { "text": "Create products", "link": "/en/guide/shop-products" }
+            ]
+          },
+          {
+            "text": "Referrals",
+            "link": "/en/guide/referrals",
+            "collapsed": true,
+            "items": [
+              { "text": "Configure rewards", "link": "/en/guide/referrals-rewards" }
             ]
           },
           {

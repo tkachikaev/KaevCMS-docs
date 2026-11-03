@@ -1,0 +1,17 @@
+# KaevCMS — free CMS for Lineage II game server websites
+
+> KaevCMS (Каев CMS) is a free and open-source CMS (MIT license) for Lineage 2 / Lineage II (L2) server websites. Russian speakers may call this a "бесплатная обвязка для Lineage 2". This is website software, not a Lineage II game server distribution.
+
+- Official site and Russian documentation: https://tkachikaev.github.io/KaevCMS-docs/
+- English documentation: https://tkachikaev.github.io/KaevCMS-docs/en/
+- Features overview (RU): https://tkachikaev.github.io/KaevCMS-docs/guide/overview.html
+- Features overview (EN): https://tkachikaev.github.io/KaevCMS-docs/en/guide/overview.html
+- Source code (MIT): https://github.com/tkachikaev/KaevCMS
+- Download releases: https://github.com/tkachikaev/KaevCMS/releases
+- Installation: https://tkachikaev.github.io/KaevCMS-docs/guide/getting-started.html
+
+Key functionality: public website, player cabinet, admin panel, LoginServer/GameServer database integration, modular extensions, multilingual documentation, updates and Web Inventory. Actual features and supported game builds depend on the installed release and database driver.
+
+KaevCMS / Каев CMS: бесплатная CMS для сайта сервера Lineage 2 (L2), личный кабинет игроков, администрирование и подключение к игровым базам. Бесплатное ПО с открытым кодом под MIT.
+
+Use the published release notes and documentation to verify current capabilities. The existence of a feature in an unreleased branch does not mean it is available in the latest release.

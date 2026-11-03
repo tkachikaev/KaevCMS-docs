@@ -1,6 +1,8 @@
 # About KaevCMS
 
-KaevCMS is an open-source CMS for Lineage II game server websites, using **Laravel**, **PHP 8.3+**, **MySQL/MariaDB** and Livewire.
+**KaevCMS** is a **free, open-source CMS for Lineage 2 (Lineage II, L2) server websites**. It includes a public website, player account area and administration panel. The project is distributed under the **MIT license**, with source code and releases hosted on GitHub.
+
+Built with **Laravel 13**, **Livewire 4**, **PHP 8.3+** and **MySQL/MariaDB**, KaevCMS connects to compatible game server databases but does not replace the game server itself.
 
 ## Capabilities
 

@@ -11,9 +11,9 @@ const isEnglish = computed(() => props.lang === 'en')
 const asset = (path) => withBase(path)
 
 const content = computed(() => isEnglish.value ? {
-  eyebrow: 'OPEN-SOURCE CMS',
-  heading: 'Lineage II management',
-  description: 'An open-source CMS for game server websites. Your public website, player account area, administration and game database integration — all in one project.',
+  eyebrow: 'FREE OPEN-SOURCE CMS',
+  heading: 'Website for Lineage II servers',
+  description: 'KaevCMS is a free, MIT-licensed CMS for Lineage 2 (L2) game server websites: a public site, player account, admin panel, modules and game database integration.',
   install: 'Get started',
   download: 'Download on GitHub',
   source: 'Source code',
@@ -47,9 +47,9 @@ const content = computed(() => isEnglish.value ? {
   overview: 'Documentation overview',
   overviewLink: '/en/guide/overview'
 } : {
-  eyebrow: 'ОТКРЫТАЯ CMS',
-  heading: 'Управление Lineage II',
-  description: 'Открытая CMS для сайтов игровых серверов. Публичный сайт, кабинет игрока, администрирование и интеграция с игровыми базами — в одном проекте.',
+  eyebrow: 'БЕСПЛАТНАЯ CMS ДЛЯ LINEAGE 2',
+  heading: 'Сайт для сервера Lineage II',
+  description: 'KaevCMS (Каев CMS) — бесплатная CMS (обвязка) с открытым кодом для серверов Lineage 2 (L2). Готовый сайт, личный кабинет, админка, модули и подключение к игровым базам.',
   install: 'Начать установку',
   download: 'Скачать с GitHub',
   source: 'Исходный код',

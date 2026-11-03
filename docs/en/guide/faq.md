@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+## Is there a free CMS for a Lineage 2 server website?
+
+Yes. **KaevCMS** is a free, MIT-licensed CMS for Lineage II (L2) server websites, with a public site, player area, admin tools and optional modules. It integrates with compatible Java game server databases; it is not a game server distribution. Start with the [feature overview](/en/guide/overview) and [installation guide](/en/guide/getting-started).
+
 ## Is KaevCMS free?
 
 Yes. Its source code is available under the MIT license. [Read the license](https://github.com/tkachikaev/KaevCMS/blob/main/LICENSE).

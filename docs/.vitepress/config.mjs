@@ -1,8 +1,11 @@
 import { defineConfig } from 'vitepress'
+import { existsSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { releases } from './releases.generated.mjs'
 
 const source = 'https://github.com/tkachikaev/KaevCMS'
 const docsRepo = 'https://github.com/tkachikaev/KaevCMS-docs'
+const siteUrl = 'https://tkachikaev.github.io/KaevCMS-docs/'
 const releaseLabel = r => `${r.tag} (${r.date.slice(8, 10)}.${r.date.slice(5, 7)}.${r.date.slice(0, 4)})`
 const ruReleaseSidebar=[{text:'Версии KaevCMS',items:[{text:'Все релизы',link:'/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/releases/'+r.slug}))]}]
 const enReleaseSidebar=[{text:'KaevCMS versions',items:[{text:'All releases',link:'/en/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/en/releases/'+r.slug}))]}]
@@ -425,13 +428,68 @@ const enSidebar = [
 export default defineConfig({
   title: 'KaevCMS',
   base: '/KaevCMS-docs/',
+  sitemap: { hostname: siteUrl },
   lang: 'ru-RU',
-  description: 'Официальный сайт и документация KaevCMS — CMS для серверов Lineage II.',
+  description: 'KaevCMS (Каев CMS) — бесплатная CMS для сайтов серверов Lineage 2 (L2). Инструкции, личный кабинет, админка и модули. Открытый код MIT.',
+  // SEO links are written to the pre-rendered page HTML during VitePress builds.
+  transformHead({ page, title, description, siteConfig }) {
+    const toPublicPath = file => {
+      if (file === 'index.md') return ''
+      if (file.endsWith('/index.md')) return file.slice(0, -'index.md'.length)
+      return file.endsWith('.md') ? file.slice(0, -3) + '.html' : file
+    }
+    const url = siteUrl + toPublicPath(page)
+    const tags = [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: url }]
+    ]
+
+    // Only advertise language alternatives when both real Markdown pages exist.
+    const isEnglish = page.startsWith('en/')
+    const ruPage = isEnglish ? page.slice(3) : page
+    const enPage = isEnglish ? page : 'en/' + page
+    if (existsSync(resolve(siteConfig.srcDir, ruPage)) &&
+        existsSync(resolve(siteConfig.srcDir, enPage))) {
+      const ruUrl = siteUrl + toPublicPath(ruPage)
+      const enUrl = siteUrl + toPublicPath(enPage)
+      tags.push(
+        ['link', { rel: 'alternate', hreflang: 'ru', href: ruUrl }],
+        ['link', { rel: 'alternate', hreflang: 'en', href: enUrl }]
+      )
+      if (ruPage === 'index.md') {
+        tags.push(['link', { rel: 'alternate', hreflang: 'x-default', href: ruUrl }])
+      }
+    }
+
+    if (page === 'index.md' || page === 'en/index.md') {
+      const english = page.startsWith('en/')
+      tags.push(['script', { type: 'application/ld+json' }, JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: 'KaevCMS',
+        alternateName: ['Каев CMS', 'Kaev CMS'],
+        description: english
+          ? 'Free open-source CMS for Lineage II (L2) game server websites.'
+          : 'Бесплатная CMS и обвязка для сайтов серверов Lineage II (L2).',
+        url: siteUrl,
+        codeRepository: source,
+        downloadUrl: source + '/releases',
+        license: source + '/blob/main/LICENSE',
+        applicationCategory: 'DeveloperApplication',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+      })])
+    }
+    return tags
+  },
   lastUpdated: true,
   head: [
     ['meta', { name: 'theme-color', content: '#101827' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'KaevCMS' }],
+    ['meta', { name: 'twitter:card', content: 'summary' }],
     ['link', { rel: 'icon', type: 'image/png', href: '/KaevCMS-docs/brand/favicon-k.png' }]
   ],
   locales: {
@@ -465,6 +523,7 @@ export default defineConfig({
     },
     en: {
       label: 'English',
+      description: 'KaevCMS is a free open-source CMS for Lineage 2 (L2) server websites, with a player account, admin panel, modules and game server integration.',
       lang: 'en-US',
       link: '/en/',
       themeConfig: {

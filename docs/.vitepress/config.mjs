@@ -1,11 +1,15 @@
 import { defineConfig } from 'vitepress'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { releases } from './releases.generated.mjs'
 
 const source = 'https://github.com/tkachikaev/KaevCMS'
 const docsRepo = 'https://github.com/tkachikaev/KaevCMS-docs'
 const siteUrl = 'https://tkachikaev.github.io/KaevCMS-docs/'
+const issueTracker = source + '/issues/'
+const telegramGroup = 'https://t.me/KaevCMSGroup'
+const telegramIcon = readFileSync(resolve('docs/public/images/social/telegram.svg'), 'utf8')
+const issueIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>'
 const releaseLabel = r => `${r.tag} (${r.date.slice(8, 10)}.${r.date.slice(5, 7)}.${r.date.slice(0, 4)})`
 const ruReleaseSidebar=[{text:'Версии KaevCMS',items:[{text:'Все релизы',link:'/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/releases/'+r.slug}))]}]
 const enReleaseSidebar=[{text:'KaevCMS versions',items:[{text:'All releases',link:'/en/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/en/releases/'+r.slug}))]}]
@@ -587,7 +591,11 @@ export default defineConfig({
     logo: { src: '/brand/kaevcms-k.webp', alt: 'KaevCMS' },
     siteTitle: false,
     search: { provider: 'local' },
-    socialLinks: [{ icon: 'github', link: source }]
+    socialLinks: [
+      { icon: 'github', link: source, ariaLabel: 'KaevCMS — исходный код / Source code' },
+      { icon: { svg: issueIcon }, link: issueTracker, ariaLabel: 'Сообщить об ошибке / Report an issue' },
+      { icon: { svg: telegramIcon }, link: telegramGroup, ariaLabel: 'Группа KaevCMS в Telegram / Telegram community' }
+    ]
   }
 })
 

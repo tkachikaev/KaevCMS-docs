@@ -17,6 +17,9 @@ const content = computed(() => isEnglish.value ? {
   install: 'Get started',
   download: 'Download on GitHub',
   source: 'Source code',
+  contactTitle: 'Found a bug?',
+  reportBug: 'Report on GitHub',
+  telegramCommunity: 'Telegram community',
   strengths: [
     { icon: 'shield', title: 'Open source' },
     { icon: 'box', title: 'Modular architecture' },
@@ -53,6 +56,9 @@ const content = computed(() => isEnglish.value ? {
   install: 'Начать установку',
   download: 'Скачать с GitHub',
   source: 'Исходный код',
+  contactTitle: 'Нашли ошибку?',
+  reportBug: 'Сообщить на GitHub',
+  telegramCommunity: 'Группа в Telegram',
   strengths: [
     { icon: 'shield', title: 'Открытый исходный код' },
     { icon: 'box', title: 'Гибкая модульная система' },
@@ -86,6 +92,8 @@ const content = computed(() => isEnglish.value ? {
 
 const github = 'https://github.com/tkachikaev/KaevCMS'
 const releases = github + '/releases'
+const issues = github + '/issues/'
+const telegram = 'https://t.me/KaevCMSGroup'
 </script>
 
 <template>
@@ -128,6 +136,19 @@ const releases = github + '/releases'
               </span>
               <span>{{ strength.title }}</span>
             </div>
+          </div>
+          <div class="kaev-home__community" :aria-label="isEnglish ? 'Support and community' : 'Ошибки и сообщество'">
+            <span class="kaev-home__community-title">{{ content.contactTitle }}</span>
+            <a class="kaev-home__community-link" :href="issues" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+              {{ content.reportBug }}
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="kaev-home__community-link" :href="telegram" target="_blank" rel="noopener noreferrer">
+              <img :src="asset('/images/social/telegram.svg')" alt="" aria-hidden="true" width="20" height="20" />
+              {{ content.telegramCommunity }}
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </div>

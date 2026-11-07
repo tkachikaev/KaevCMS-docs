@@ -317,3 +317,52 @@ html.dark body:has(.kaev-home) .VPNavBar::before { background: linear-gradient(1
 @media (prefers-reduced-motion: reduce) {
   .kaev-home__hero-image { transition: none; }
 }
+
+
+/* Support links under the landing CTA: compact, readable in both themes. */
+.kaev-home__community {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px 15px;
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(160, 140, 110, .24);
+}
+.kaev-home__community-title {
+  color: var(--kh-muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+.kaev-home__community-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  color: #835d29;
+  font-size: 13px;
+  font-weight: 650;
+  transition: color .16s ease;
+}
+.kaev-home__community-link:hover { color: #523919; }
+.kaev-home__community-link svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.kaev-home__community-link img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.kaev-home__community-link > span { font-size: 12px; }
+.dark .kaev-home__community { border-color: rgba(198, 175, 230, .22); }
+.dark .kaev-home__community-link { color: #d2b1ee; }
+.dark .kaev-home__community-link:hover { color: #f3e4ff; }
+@media (prefers-reduced-motion: reduce) {
+  .kaev-home__community-link { transition: none; }
+}

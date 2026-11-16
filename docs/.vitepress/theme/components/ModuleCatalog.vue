@@ -11,7 +11,7 @@ const labels = computed(() => ru.value
 
 const modules = [
   {
-    id: 'donations', version: '1.16.1',
+    id: 'donations', version: '1.17.14',
     ru: {
       name: 'Пожертвования',
       description: 'Игрок пополняет баланс монет через подключённую платёжную систему. Монеты также можно обменивать на игровые предметы через веб-инвентарь.',
@@ -26,7 +26,7 @@ const modules = [
     }
   },
   {
-    id: 'shop', version: '1.0.6', sourceOnly: true,
+    id: 'shop', version: '1.0.6',
     imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1e3b2148f557421fcae6eb5c1151fbae82896512/modules/shop/assets/module.webp',
     ru: {
       name: 'Магазин',
@@ -42,7 +42,7 @@ const modules = [
     }
   },
   {
-    id: 'referrals', version: '1.0.1', sourceOnly: true,
+    id: 'referrals', version: '1.0.1',
     imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1e3b2148f557421fcae6eb5c1151fbae82896512/modules/referrals/assets/module.webp',
     ru: {
       name: 'Реферальная система',
@@ -88,6 +88,22 @@ const modules = [
     }
   },
   {
+    id: 'news-comments', version: '1.0.0',
+    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/d9968cd222e17d3ae62486a287fc435a971b035c/modules/news-comments/assets/module.webp',
+    ru: {
+      name: 'Комментарии к новостям',
+      description: 'Обсуждения под опубликованными новостями: ответы с указанием адресата, редактирование, проверка сообщений и защита от флуда.',
+      example: 'Позволить игрокам обсуждать новости сайта, сохраняя контроль над публикацией.',
+      short: 'Обсуждения новостей с модерацией'
+    },
+    en: {
+      name: 'News Comments',
+      description: 'Discussions under published news: linked replies, player edits, moderation and configurable anti-spam limits.',
+      example: 'Let players discuss news while keeping moderation controls.',
+      short: 'Moderated news discussions'
+    }
+  },
+  {
     id: 'support-tickets', version: '1.7.3',
     ru: {
       name: 'Техническая поддержка',
@@ -119,7 +135,6 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
             <div class="module-card__meta">
               <span class="module-version">v{{ item.version }}</span>
               <span class="module-badge">{{ labels.free }}</span>
-              <span v-if="item.sourceOnly" class="module-availability">{{ ru ? 'В исходниках · CMS 0.57+' : 'Source only · CMS 0.57+' }}</span>
             </div>
           </div>
         </div>
@@ -151,7 +166,7 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
               </span>
             </td>
             <td>{{ localized(item).short }}</td>
-            <td class="module-table__version">{{ item.version }}<small v-if="item.sourceOnly" class="module-availability"> · main</small></td>
+            <td class="module-table__version">{{ item.version }}</td>
             <td><span class="module-badge">{{ labels.free }}</span></td>
           </tr>
         </tbody>
@@ -161,7 +176,6 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
 </template>
 
 <style scoped>
-.module-availability { font-size: 11px; font-weight: 500; color: var(--vp-c-text-3); white-space: normal; }
 .module-card__docs { margin: 0.5rem 0 0; font-weight: 600; }
 .module-card__docs a { color: var(--vp-c-brand-1); }
 .module-card__docs a:hover { text-decoration: underline; }

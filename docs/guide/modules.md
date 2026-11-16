@@ -2,7 +2,7 @@
 
 **Выберите модуль в дереве слева.** Нажатие на название открывает его обзор, а стрелка раскрывает вложенные инструкции. Карточки ниже — дополнительный способ выбрать модуль.
 
-Модули добавляют новые возможности для сайта и личного кабинета. Здесь представлены **шесть модулей KaevCMS**. Все они доступны бесплатно и находятся в официальном репозитории.
+Модули добавляют новые возможности для сайта и личного кабинета. Здесь представлены **семь модулей KaevCMS**. Все они доступны бесплатно и находятся в официальном репозитории.
 
 ## Разделы модулей
 
@@ -11,10 +11,11 @@
 - **[Реферальная система](/guide/referrals)** — [настройка наград за уровни](/guide/referrals-rewards).
 - **[Промокоды](/guide/promo-codes)** — [как создать код](/guide/promo-codes-create).
 - **[Ежедневные награды](/guide/daily-rewards)** — [как создать календарь](/guide/daily-rewards-calendar).
+- **[Комментарии к новостям](/guide/news-comments)** — [настройки](/guide/news-comments-settings) и [модерация](/guide/news-comments-moderation).
 - **[Техподдержка](/guide/support-tickets)** — [настройки](/guide/support-tickets-settings) и [работа с обращениями](/guide/support-tickets-requests).
 
-::: warning Новые модули
-**Shop 1.0.6** и **Referrals 1.0.1** требуют **KaevCMS 0.57.0+**. Они доступны в исходниках `main`, но **на 3 ноября 2026 года последний опубликованный релиз — 0.56.1**. Проверяйте [релизы](https://github.com/tkachikaev/KaevCMS/releases), прежде чем устанавливать модули на рабочий сайт.
+::: info Актуальные версии
+**News Comments 1.0.0** включён в официальный релиз **KaevCMS 0.59.0**. Магазин и реферальная система также входят в выпущенные версии. Перед установкой всегда сверяйтесь с [релизами KaevCMS](https://github.com/tkachikaev/KaevCMS/releases).
 :::
 
 ## Каталог модулей
@@ -38,6 +39,7 @@
 - [Промокоды — документация модуля](https://github.com/tkachikaev/KaevCMS/tree/main/modules/promo-codes)
 - [Ежедневные награды — календарь подарков](https://github.com/tkachikaev/KaevCMS/blob/main/docs/ru/DAILY_REWARDS.md)
 - [Техническая поддержка — обращения игроков](https://github.com/tkachikaev/KaevCMS/blob/main/modules/support-tickets/docs/README.ru.md)
+- [Комментарии к новостям — инструкция для администраторов](https://github.com/tkachikaev/KaevCMS/blob/main/modules/news-comments/docs/README.ru.md)
 - [Магазин — документация модуля](https://github.com/tkachikaev/KaevCMS/blob/main/docs/ru/SHOP.md)
 - [Реферальная система — документация модуля](https://github.com/tkachikaev/KaevCMS/blob/main/docs/ru/REFERRALS.md)
 

@@ -12,7 +12,7 @@ The **Shop** lets players purchase game items using their KaevCMS wallet coins. 
 After checkout, items arrive in **Web Inventory**. The player sends them to an in-game character separately. Shop purchases use CMS coins, **not direct real-money checkout**. Players can obtain coins through a configured provider in [Donations](/en/guide/donations).
 
 ::: info Availability
-Shop **1.0.6** is included in the source code and requires **KaevCMS 0.57.0 or newer**. Check [published releases](https://github.com/tkachikaev/KaevCMS/releases) before installing: inclusion in `main` does not necessarily mean it is in the latest official release.
+Shop **1.0.6** is included in the [official KaevCMS 0.59.0 release](https://github.com/tkachikaev/KaevCMS/releases/tag/0.59.0) and requires **KaevCMS 0.57.0 or newer**. Back up your database and use a compatible update package.
 :::
 
 ## How the catalog works

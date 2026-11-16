@@ -191,6 +191,15 @@ const ruSidebar = [
             ]
           },
           {
+            "text": "Комментарии к новостям",
+            "link": "/guide/news-comments",
+            "collapsed": true,
+            "items": [
+              { "text": "Настройки", "link": "/guide/news-comments-settings" },
+              { "text": "Модерация", "link": "/guide/news-comments-moderation" }
+            ]
+          },
+          {
             "text": "Техподдержка",
             "link": "/guide/support-tickets",
             "collapsed": true,
@@ -412,6 +421,15 @@ const enSidebar = [
                 "text": "Create a calendar",
                 "link": "/en/guide/daily-rewards-calendar"
               }
+            ]
+          },
+          {
+            "text": "News Comments",
+            "link": "/en/guide/news-comments",
+            "collapsed": true,
+            "items": [
+              { "text": "Settings", "link": "/en/guide/news-comments-settings" },
+              { "text": "Moderation", "link": "/en/guide/news-comments-moderation" }
             ]
           },
           {

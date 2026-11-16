@@ -12,7 +12,7 @@ Players share a **personal invitation link**. A friend creates a new KaevCMS web
 Rewards go to **Web Inventory**, not wallet coins or directly to a character. Players can transfer their inventory items to a character using the normal delivery feature.
 
 ::: info Availability
-Referrals **1.0.1** is present in the source code and requires **KaevCMS 0.57.0+**. Check [official releases](https://github.com/tkachikaev/KaevCMS/releases) before installing. Test registration, GameServer access and reward delivery on a separate installation before enabling it for players.
+Referrals **1.0.1** is included in the [official KaevCMS 0.59.0 release](https://github.com/tkachikaev/KaevCMS/releases/tag/0.59.0) and requires **KaevCMS 0.57.0+**. Test registration, GameServer access and reward delivery on a separate installation before enabling it for players.
 :::
 
 ## Example

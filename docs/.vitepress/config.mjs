@@ -191,6 +191,15 @@ const ruSidebar = [
             ]
           },
           {
+            "text": "Форум",
+            "link": "/guide/forum",
+            "collapsed": true,
+            "items": [
+              { "text": "Настройки", "link": "/guide/forum-settings" },
+              { "text": "Темы оформления", "link": "/guide/forum-themes" }
+            ]
+          },
+          {
             "text": "Комментарии к новостям",
             "link": "/guide/news-comments",
             "collapsed": true,
@@ -421,6 +430,15 @@ const enSidebar = [
                 "text": "Create a calendar",
                 "link": "/en/guide/daily-rewards-calendar"
               }
+            ]
+          },
+          {
+            "text": "Forum",
+            "link": "/en/guide/forum",
+            "collapsed": true,
+            "items": [
+              { "text": "Settings", "link": "/en/guide/forum-settings" },
+              { "text": "Forum themes", "link": "/en/guide/forum-themes" }
             ]
           },
           {

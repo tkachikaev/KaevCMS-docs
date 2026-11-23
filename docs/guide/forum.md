@@ -5,7 +5,7 @@ description: "Модуль Форум для KaevCMS: готовые разде�
 
 # Форум
 
-<img src="https://raw.githubusercontent.com/tkachikaev/KaevCMS/8dde71d8535a2046238c897382615498fa8e89c0/modules/forum/assets/module.webp" alt="Иконка модуля Форум" width="72" height="72" />
+<img src="https://raw.githubusercontent.com/tkachikaev/KaevCMS/main/modules/forum/assets/module.webp" alt="Иконка модуля Форум" width="72" height="72" />
 
 **Форум KaevCMS** — полноценное место для общения игроков прямо на сайте игрового сервера. Здесь можно обсуждать новости, задавать вопросы, предлагать идеи и помогать другим участникам.
 
@@ -58,4 +58,4 @@ description: "Модуль Форум для KaevCMS: готовые разде�
 - [**Настройка форума**](/guide/forum-settings) — доступ, разделы, модераторы, ссылки, изображения и список активности.
 - [**Оформление форума**](/guide/forum-themes) — как выбрать готовую тему и где разместить свою.
 
-[Техническая документация в ветке forum](https://github.com/tkachikaev/KaevCMS/blob/forum/modules/forum/docs/README.ru.md) · [Исходный код модуля](https://github.com/tkachikaev/KaevCMS/tree/forum/modules/forum).
+[Техническая документация](https://github.com/tkachikaev/KaevCMS/blob/main/modules/forum/docs/README.ru.md) · [Исходный код модуля](https://github.com/tkachikaev/KaevCMS/tree/main/modules/forum).

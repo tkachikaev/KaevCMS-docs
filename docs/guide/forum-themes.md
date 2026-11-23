@@ -16,7 +16,7 @@ description: "Как выбрать тему оформления форума �
 3. Нажмите **«Активировать»**. Изменение применяется к форуму, а не ко всему сайту.
 4. Откройте **`/forum`** и проверьте внешний вид на компьютере и телефоне.
 
-В ветке `forum` предусмотрены две готовые темы:
+В комплекте с форумом доступны две готовые темы:
 
 - **Frost** (`kaev-frost`) — сине-серое оформление, вариант по умолчанию.
 - **Classic** (`kaev-classic`) — более тёплое оформление с акцентами под классический стиль KaevCMS.
@@ -33,4 +33,4 @@ description: "Как выбрать тему оформления форума �
 
 **Owner** и **Administrator** могут переключать темы; **Auditor** имеет только просмотр.
 
-[Обзор форума](/guide/forum) · [Настройки](/guide/forum-settings) · [Исходники тем](https://github.com/tkachikaev/KaevCMS/tree/forum/public/forum-themes).
+[Обзор форума](/guide/forum) · [Настройки](/guide/forum-settings) · [Исходники тем](https://github.com/tkachikaev/KaevCMS/tree/main/public/forum-themes).

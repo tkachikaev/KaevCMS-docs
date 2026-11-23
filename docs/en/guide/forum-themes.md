@@ -16,7 +16,7 @@ After enabling the module, an additional item appears under **Administration →
 3. Select **Activate** for the theme you want.
 4. Open **`/forum`** to check the appearance on desktop and mobile.
 
-The `forum` branch includes two themes:
+KaevCMS includes two ready-made forum themes:
 
 - **Frost** (`kaev-frost`) — a cool blue-gray look and the default theme.
 - **Classic** (`kaev-classic`) — a warmer look inspired by the classic KaevCMS player account design.
@@ -33,4 +33,4 @@ A forum theme is **CSS and metadata only**: it cannot execute PHP or provide arb
 
 **Owner** and **Administrator** can switch themes. **Auditor** has read-only access.
 
-[Forum overview](/en/guide/forum) · [Forum settings](/en/guide/forum-settings) · [Theme source folders](https://github.com/tkachikaev/KaevCMS/tree/forum/public/forum-themes).
+[Forum overview](/en/guide/forum) · [Forum settings](/en/guide/forum-settings) · [Theme source folders](https://github.com/tkachikaev/KaevCMS/tree/main/public/forum-themes).

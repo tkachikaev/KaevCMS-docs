@@ -57,4 +57,4 @@ description: "Как настроить доступ, разделы, права
 
 Для своевременной очистки закрытой истории правок (хранится до **30 дней**) и старых уведомлений нужен штатный планировщик KaevCMS. Обычно Cron запускает команду **`php artisan schedule:run`** каждую минуту.
 
-[Обзор форума](/guide/forum) · [Оформление форума](/guide/forum-themes) · [Техническая инструкция](https://github.com/tkachikaev/KaevCMS/blob/forum/modules/forum/docs/README.ru.md).
+[Обзор форума](/guide/forum) · [Оформление форума](/guide/forum-themes) · [Техническая инструкция](https://github.com/tkachikaev/KaevCMS/blob/main/modules/forum/docs/README.ru.md).

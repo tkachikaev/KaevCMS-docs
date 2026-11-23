@@ -57,4 +57,4 @@ Sign in as a regular player and check that only permitted sections are visible, 
 
 To clean up private edit history (retained for up to **30 days**) and old notifications on schedule, keep the normal KaevCMS scheduler running. A typical Cron job executes **`php artisan schedule:run`** every minute.
 
-[Forum overview](/en/guide/forum) · [Forum appearance](/en/guide/forum-themes) · [Technical documentation](https://github.com/tkachikaev/KaevCMS/blob/forum/modules/forum/docs/README.en.md).
+[Forum overview](/en/guide/forum) · [Forum appearance](/en/guide/forum-themes) · [Technical documentation](https://github.com/tkachikaev/KaevCMS/blob/main/modules/forum/docs/README.en.md).

@@ -88,8 +88,8 @@ const modules = [
     }
   },
   {
-    id: 'forum', version: '0.10.0', devBranch: true,
-    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/8dde71d8535a2046238c897382615498fa8e89c0/modules/forum/assets/module.webp',
+    id: 'forum', version: '0.10.0',
+    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/main/modules/forum/assets/module.webp',
     ru: {
       name: 'Форум',
       description: 'Полноценный форум с общими аккаунтами KaevCMS: готовые разделы, темы, редактор, ответы, уведомления и модерация. Отдельная регистрация не нужна.',
@@ -151,7 +151,6 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
             <div class="module-card__meta">
               <span class="module-version">v{{ item.version }}</span>
               <span class="module-badge">{{ labels.free }}</span>
-              <span v-if="item.devBranch" class="module-dev-note">{{ ru ? 'Ветка forum · CMS 0.61+' : 'forum branch · CMS 0.61+' }}</span>
             </div>
           </div>
         </div>
@@ -183,7 +182,7 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
               </span>
             </td>
             <td>{{ localized(item).short }}</td>
-            <td class="module-table__version">{{ item.version }}<small v-if="item.devBranch" class="module-dev-note"> · {{ ru ? 'разработка' : 'development' }}</small></td>
+            <td class="module-table__version">{{ item.version }}</td>
             <td><span class="module-badge">{{ labels.free }}</span></td>
           </tr>
         </tbody>
@@ -193,7 +192,6 @@ const iconSrc = item => item.imageUrl || withBase(`/modules/${item.id}.webp`)
 </template>
 
 <style scoped>
-.module-dev-note { color: var(--vp-c-text-3); font-size: 11px; font-weight: 500; }
 .module-card__docs { margin: 0.5rem 0 0; font-weight: 600; }
 .module-card__docs a { color: var(--vp-c-brand-1); }
 .module-card__docs a:hover { text-decoration: underline; }

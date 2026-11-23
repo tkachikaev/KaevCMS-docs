@@ -5,7 +5,7 @@ description: "Forum module for KaevCMS: player discussions, categories, topics, 
 
 # Forum
 
-<img src="https://raw.githubusercontent.com/tkachikaev/KaevCMS/8dde71d8535a2046238c897382615498fa8e89c0/modules/forum/assets/module.webp" alt="Forum module icon" width="72" height="72" />
+<img src="https://raw.githubusercontent.com/tkachikaev/KaevCMS/main/modules/forum/assets/module.webp" alt="Forum module icon" width="72" height="72" />
 
 The **KaevCMS Forum** is a fully featured discussion space for your game server community. Players can ask questions, share ideas, discuss announcements and help each other right on your website.
 
@@ -58,4 +58,4 @@ CMS **Owner** and **Administrator** accounts can post under their administrative
 - [**Forum settings**](/en/guide/forum-settings) — categories, permissions, moderators and posting policies.
 - [**Forum themes**](/en/guide/forum-themes) — choosing an appearance or creating one.
 
-[Technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/forum/modules/forum/docs/README.en.md) · [Forum source code](https://github.com/tkachikaev/KaevCMS/tree/forum/modules/forum).
+[Technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/main/modules/forum/docs/README.en.md) · [Forum source code](https://github.com/tkachikaev/KaevCMS/tree/main/modules/forum).

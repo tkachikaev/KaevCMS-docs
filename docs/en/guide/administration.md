@@ -15,6 +15,12 @@ KaevCMS contains functionality for:
 
 Available sections depend on the installed release and current admin permissions.
 
+## Game accounts
+
+In KaevCMS 0.63.0, **Users → Game accounts** lists accounts from the selected login server, their CMS owners, characters and ownership history. Owners and administrators may link unassigned accounts or unlink existing assignments; auditors have read-only access. Direct transfer is prohibited: unlink and link separately to change the owner. These actions do not modify game passwords, characters, wallet balances or rewards. Unfinished deliveries or external writes may block changes.
+
+User details include a wallet summary and linked game accounts with character counts. [Full rules and operation recovery](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/ADMINISTRATION.md#game-accounts).
+
 ## Social sign-in
 
 See the **[social sign-in guide](/en/guide/social-auth)** to configure Google, Yandex ID, VK ID, Telegram, Discord and Facebook and learn how existing players link accounts. Each provider is configured and enabled independently.
@@ -27,9 +33,6 @@ Russian and English are included. Use **[Language settings](/en/guide/languages)
 
 For email verification and password resets, configure SMTP using the **[Mail guide](/en/guide/mail)**. The [three delivery modes](/en/guide/mail-modes) are compared separately.
 
-## Mail
-
-See **[Mail configuration](/en/guide/mail)** for SMTP setup and testing, and **[delivery mode comparison](/en/guide/mail-modes)** for synchronous, background and database-queued delivery.
 
 ## Modules
 

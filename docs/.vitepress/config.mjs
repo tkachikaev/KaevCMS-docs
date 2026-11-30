@@ -209,6 +209,10 @@ const ruSidebar = [
             ]
           },
           {
+            "text": "Голосование",
+            "link": "/guide/voting"
+          },
+          {
             "text": "Техподдержка",
             "link": "/guide/support-tickets",
             "collapsed": true,
@@ -449,6 +453,10 @@ const enSidebar = [
               { "text": "Settings", "link": "/en/guide/news-comments-settings" },
               { "text": "Moderation", "link": "/en/guide/news-comments-moderation" }
             ]
+          },
+          {
+            "text": "Voting",
+            "link": "/en/guide/voting"
           },
           {
             "text": "Support Tickets",

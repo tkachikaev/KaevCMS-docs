@@ -9,7 +9,7 @@ KaevCMS stores website data in its own database and uses **separate external con
 - **Drivers**: schema-specific compatibility.
 - **Diagnostics**: connection and database schema checks without exposing credentials.
 
-Built-in drivers support **L2J Mobius** and **RUSaCis**. The **[JSON Driver Builder (Beta)](/en/guide/driver-builder)** lets administrators map database tables and columns for other Java builds **without writing a PHP driver**. The builder currently targets **MySQL/MariaDB**, and each game build still needs compatibility tests.
+KaevCMS 0.63.0 includes profiles for **L2J Mobius, Mobius Legacy, RUSaCis, Lucera 2, aCis and L2J Server**. Available features depend on the database schema; bundled Lucera 2 supports heroes and castles but not character rescue. The **[JSON Driver Builder (Beta)](/en/guide/driver-builder)** lets administrators map database tables and columns for other Java builds **without writing a PHP driver**. The builder currently targets **MySQL/MariaDB**, and each game build still needs compatibility tests.
 
 ## Driver Builder (Beta)
 

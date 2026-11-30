@@ -21,7 +21,7 @@ The builder was introduced in the KaevCMS **0.54.x** codebase and compatibility 
 | **GameServer** | Characters, levels, online status, PvP/PK, rankings, heroes, castles, table relations and filters. |
 | **JSON profile** | Saved mappings, copies, exports and imports across sites. |
 
-Built-in profiles for **L2J Mobius** and **RUSaCis** can be used as starting points and adapted to your game database.
+Version 0.63.0 includes profiles for **L2J Mobius, Mobius Legacy, RUSaCis, Lucera 2, aCis and L2J Server**. They can be used as starting points and adapted to your game database.
 
 ## Create a driver
 
@@ -32,11 +32,11 @@ Built-in profiles for **L2J Mobius** and **RUSaCis** can be used as starting poi
 5. Map CMS fields to the tables and columns in your game database. For LoginServer, select the game password format. For GameServer, configure statistics and table relations as needed.
 6. Click **Save driver**.
 
-The new profile appears in the catalog and can be selected when configuring LoginServer or GameServer under **Servers**. **Saving a profile does not modify the game database or switch existing server connections.**
+The new profile appears in the catalog and can be selected when configuring LoginServer or GameServer under **Servers**. **Saving a profile does not modify the game database or switch existing server connections.** Verify the connection and explicitly apply a custom or edited profile to activate it.
 
 ## Supported game password formats
 
-The LoginServer builder supports **six formats**:
+The LoginServer builder supports **seven formats**:
 
 | Format | Profile identifier |
 | --- | --- |
@@ -46,6 +46,7 @@ The LoginServer builder supports **six formats**:
 | MD5 in hexadecimal | md5_hex |
 | SHA-256 in hexadecimal | sha256_hex |
 | Whirlpool in hexadecimal | whirlpool_hex |
+| Whirlpool encoded as Base64 | whirlpool_base64 |
 
 Choose **the format your Java LoginServer actually uses**. You do not need to change the game's password algorithm for the CMS. Arbitrary algorithms or executable code in JSON are not supported.
 

@@ -21,7 +21,7 @@ The file describes **tables, columns and capabilities**, but excludes **the data
 1. Open **Servers → Drivers → Import**.
 2. Select a **`.json` file no larger than 256 KB** and confirm.
 3. The profile appears under its driver type. Adjust its table/column mappings if needed.
-4. When configuring your **LoginServer** or **GameServer**, select the imported driver from the list.
+4. When configuring your **LoginServer** or **GameServer**, select the imported driver from the list, verify the connection and apply the profile.
 
 If an ID already exists, the CMS creates **a separate profile with a new ID**, leaving the original unchanged.
 

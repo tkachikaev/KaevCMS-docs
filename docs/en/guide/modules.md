@@ -2,7 +2,7 @@
 
 **Choose a module in the left-hand tree.** Click its name for the overview or the arrow to expand its documentation. The cards below provide an alternative way to browse.
 
-Modules add features to your website and player accounts. These **eight KaevCMS modules** are included with the project. Each module is free and available in the official repository.
+Modules add features to your website and player accounts. This catalog includes the bundled KaevCMS modules, including Voting in version 0.63.0. Each module is free and available in the official repository.
 
 ## Module documentation
 
@@ -13,6 +13,7 @@ Modules add features to your website and player accounts. These **eight KaevCMS 
 - **[Daily Rewards](/en/guide/daily-rewards)** — [create a calendar](/en/guide/daily-rewards-calendar).
 - **[Forum](/en/guide/forum)** — [sections and settings](/en/guide/forum-settings), [forum themes](/en/guide/forum-themes).
 - **[News Comments](/en/guide/news-comments)** — [settings](/en/guide/news-comments-settings) and [moderation](/en/guide/news-comments-moderation).
+- **[Voting](/en/guide/voting)** — KTreon integration and vote rewards.
 - **[Support Tickets](/en/guide/support-tickets)** — [settings](/en/guide/support-tickets-settings) and [managing requests](/en/guide/support-tickets-requests).
 
 
@@ -24,7 +25,7 @@ Modules add features to your website and player accounts. These **eight KaevCMS 
 
 1. Sign in to the administration panel as the site owner.
 2. Open **Modules**.
-3. Select a module, enable it and adjust its settings.
+3. Select a module, apply pending migrations, enable it and adjust its settings.
 4. For Shop and reward modules, configure the game server, Web Inventory and relevant enable switches. Referrals also needs a running Cron scheduler. For delivery to characters, follow **[Delivering items to the game](/en/guide/reward-delivery)**.
 
 ::: info What does “Free” mean?

@@ -73,7 +73,7 @@ const modules = [
     }
   },
   {
-    id: 'daily-rewards', version: '1.3.3',
+    id: 'daily-rewards', version: '1.4.0',
     ru: {
       name: 'Ежедневные награды',
       description: 'Календарь ежедневных подарков: настройте награды на каждый день месяца. Игрок забирает доступный подарок для своего игрового аккаунта.',
@@ -117,6 +117,22 @@ const modules = [
       description: 'Discussions under published news: linked replies, player edits, moderation and configurable anti-spam limits.',
       example: 'Let players discuss news while keeping moderation controls.',
       short: 'Moderated news discussions'
+    }
+  },
+  {
+    id: 'voting', version: '0.6.0',
+    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1edc29495a7a3a41de5a634b83a2976bb4fc3702/modules/voting/assets/module.webp',
+    ru: {
+      name: 'Голосование',
+      description: 'Интеграция с KTreon: игроки получают настроенные награды за подтверждённые голосования в веб-инвентарь.',
+      example: 'Поощрять голосование за проект с отдельными наборами для игровых серверов.',
+      short: 'Награды за голосование через KTreon'
+    },
+    en: {
+      name: 'Voting',
+      description: 'KTreon integration: players receive configured rewards for confirmed votes in Web Inventory.',
+      example: 'Reward voting for the project with server-specific bundles.',
+      short: 'Vote rewards through KTreon'
     }
   },
   {

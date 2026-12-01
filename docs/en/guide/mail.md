@@ -26,6 +26,11 @@ Click **Save mail settings**, then **Send test email** to an address you control
 The SMTP password is stored encrypted. Leave the field blank to keep the existing password. A change of the application's encryption key may require you to re-enter it.
 :::
 
+
+::: tip Email verification
+In KaevCMS 0.63.0, opening a verification link while signed in to a different master account displays a clear instruction. Sign out of the other account and open the link for the intended user.
+:::
+
 ## 2. Choose a delivery mode
 
 On the **Delivery** tab, choose between:

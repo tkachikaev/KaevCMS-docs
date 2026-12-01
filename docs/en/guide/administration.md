@@ -17,9 +17,26 @@ Available sections depend on the installed release and current admin permissions
 
 ## Game accounts
 
-In KaevCMS 0.63.0, **Users → Game accounts** lists accounts from the selected login server, their CMS owners, characters and ownership history. Owners and administrators may link unassigned accounts or unlink existing assignments; auditors have read-only access. Direct transfer is prohibited: unlink and link separately to change the owner. These actions do not modify game passwords, characters, wallet balances or rewards. Unfinished deliveries or external writes may block changes.
+In KaevCMS 0.63.0, open **Users → Game accounts** and select a LoginServer. The catalogue reads accounts directly from the game database, including those created outside the CMS. Search matches the beginning of a login; the ownership filter shows all, linked or unlinked accounts.
 
-User details include a wallet summary and linked game accounts with character counts. [Full rules and operation recovery](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/ADMINISTRATION.md#game-accounts).
+The Details page shows the CMS owner, available account information and characters across associated worlds, including avatars, classes, levels and online status. Unavailable character counts are shown as a dash, not zero. The administrator's user profile displays wallet balance/status, linked accounts, chronicles and character counts; Details opens the game account page.
+
+### Link and unlink accounts
+
+1. Find the account in the catalogue and open its details.
+2. For a free account, select the link action, search for the CMS user by name/email prefix or ID, select an associated GameServer, enter a reason and confirm.
+3. For an existing link, select unlink, enter a reason and confirm.
+4. To change the owner, unlink and then link separately. Direct transfer is unavailable.
+
+The Owner and Administrator may perform these operations; the Auditor has read-only access. Ownership history records previous/new owners, the administrator, date and reason independently of ordinary audit cleanup. After upgrading, the current link becomes the initial recorded state; unknown earlier dates cannot be restored.
+
+::: warning Security
+Linking does not change game passwords, characters, payments, wallets, rewards or Web Inventory. A previous owner may know the game password. Old voting invitations become invalid and accounts with changed ownership history do not qualify for new referral achievements. Pending reward deliveries, password changes, character rescue and uncertain external writes block ownership changes. Do not manually clear these protections.
+:::
+
+Linking requires a verifiable game account, a unique login index and compatible login comparison rules. When an external account has been deleted or the LoginServer is unavailable, an exact local link may be removed, but a new link cannot be created without verification. If Voting was previously installed, apply its migrations first.
+
+For HTTP 429, wait for the rate-limit interval to expire: catalogue reads, owner lookup and saves have separate limits. Follow the [technical administration rules](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/ADMINISTRATION.md#game-accounts) for uncertain writes and reward queue recovery.
 
 ## Social sign-in
 

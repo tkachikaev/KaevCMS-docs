@@ -11,6 +11,12 @@ Update workflows depend on your deployment type and the package format. **Do not
 5. Test the upgrade in staging if possible.
 6. Validate SHA-256 against the published checksum.
 
+## Upgrading to 0.63.0
+
+[Release 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0) includes full VDS and shared-hosting packages and the cumulative package `KaevCMS-cumulative-update-0.42.4-0.61.0-to-0.63.0.zip`. Verify your installed version against the archive manifest, not just its filename.
+
+After upgrading, apply pending CMS and installed-module migrations (including Voting if installed). Check game server connections, the game account catalogue and forum operation. Custom forum themes now live in `storage/app/forum-themes`; back up old custom themes before upgrading and verify their availability afterwards.
+
 ## Installing and verifying the VDS Update Agent
 
 This step is required only for starting updates from the administration panel. The agent is not installed automatically and is not required for manual SSH updates.

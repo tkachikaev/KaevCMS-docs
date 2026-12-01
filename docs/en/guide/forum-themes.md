@@ -25,7 +25,9 @@ Both support light and dark modes.
 
 ## Add your own design
 
-Theme files live under **`public/forum-themes/`**. Copy an existing theme folder, modify **`theme.css`**, provide details in **`theme.json`** and optionally add a preview. A valid, compatible theme then becomes available in the administration list.
+Starting with KaevCMS 0.63.0, custom themes live outside the document root in **`storage/app/forum-themes/<slug>/`**. Bundled Frost and Classic (both 1.0.0) remain in `public/forum-themes/`.
+
+Copy a bundled theme folder into the private directory under a new unique name, edit `theme.css` and `theme.json`, and optionally add a preview. Ensure the application can read the files. After upgrading, verify the old custom theme is present in the new directory and restore it from a backup if needed. Do not overwrite bundled themes.
 
 ::: info
 A forum theme is **CSS and metadata only**: it cannot execute PHP or provide arbitrary server-side templates. Remote CSS imports and external asset URLs are restricted.
@@ -33,4 +35,4 @@ A forum theme is **CSS and metadata only**: it cannot execute PHP or provide arb
 
 **Owner** and **Administrator** can switch themes. **Auditor** has read-only access.
 
-[Forum overview](/en/guide/forum) · [Forum settings](/en/guide/forum-settings) · [Theme source folders](https://github.com/tkachikaev/KaevCMS/tree/main/public/forum-themes).
+[Forum overview](/en/guide/forum) · [Forum settings](/en/guide/forum-settings) · [Theme source folders](https://github.com/tkachikaev/KaevCMS/tree/0.63.0/public/forum-themes).

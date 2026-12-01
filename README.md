@@ -41,7 +41,7 @@ docs/
 └── public/brand/              # SVG mark
 ~~~
 
-For a new article, add both RU and EN copies and update their corresponding sidebar entries in config.mjs. Check that all claims correspond to **released** KaevCMS behavior. Source code currently used as the initial documentation baseline: 0.47.38. Later functionality must be reviewed against its own release.
+For a new article, add both RU and EN copies and update their corresponding sidebar entries in config.mjs. Check that all claims correspond to **released** KaevCMS behavior. Current documentation baseline: KaevCMS 0.63.0 ([release notes](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0)). Later functionality must be reviewed against its own release.
 
 ## Reference material
 

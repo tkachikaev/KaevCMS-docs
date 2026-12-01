@@ -39,3 +39,6 @@ The application is published under the **MIT license**.
 This site is an accessible introduction. More advanced procedures link back to the technical documentation maintained with the KaevCMS source code.
 :::
 
+## Features in 0.63.0
+
+Unified JSON driver engine, Lucera 2, aCis and L2J Server support, game account management with ownership history, Voting with KTreon and the improved forum editor. [Release 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0).

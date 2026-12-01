@@ -47,6 +47,12 @@ The structure is just a starting point. The Owner can create, rename, reorder, m
 
 Moderators can pin, close, move, hide and restore discussions. Access to reading, starting topics and replying can be configured **per section**.
 
+## What's new in Forum 0.10.0
+
+Images from approved HTTPS hosts can now be inserted directly within message text, moved and resized while preserving their aspect ratio. Uploading files to the CMS server remains unsupported.
+
+Search, pagination, section statistics and mobile navigation have improved. Search results refresh after posts are edited or deleted; hidden and deleted discussions are not exposed to unauthorized users.
+
 ## Shared website authentication
 
 A player uses their existing KaevCMS session. Enabled website sign-in providers, such as Google or Telegram, work through the **normal website login**, not separate forum logins.
@@ -58,4 +64,4 @@ CMS **Owner** and **Administrator** accounts can post under their administrative
 - [**Forum settings**](/en/guide/forum-settings) — categories, permissions, moderators and posting policies.
 - [**Forum themes**](/en/guide/forum-themes) — choosing an appearance or creating one.
 
-[Technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/main/modules/forum/docs/README.en.md) · [Forum source code](https://github.com/tkachikaev/KaevCMS/tree/main/modules/forum).
+[Technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/modules/forum/docs/README.en.md) · [Forum source code](https://github.com/tkachikaev/KaevCMS/tree/main/modules/forum).

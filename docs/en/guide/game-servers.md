@@ -11,6 +11,17 @@ KaevCMS stores website data in its own database and uses **separate external con
 
 KaevCMS 0.63.0 includes profiles for **L2J Mobius, Mobius Legacy, RUSaCis, Lucera 2, aCis and L2J Server**. Available features depend on the database schema; bundled Lucera 2 supports heroes and castles but not character rescue. The **[JSON Driver Builder (Beta)](/en/guide/driver-builder)** lets administrators map database tables and columns for other Java builds **without writing a PHP driver**. The builder currently targets **MySQL/MariaDB**, and each game build still needs compatibility tests.
 
+## Bundled profiles in 0.63.0
+
+| Build | Password format | Features |
+| --- | --- | --- |
+| Lucera 2 (C6 / Classic) | Whirlpool/Base64 with `PasswordHash=whirlpool2` | Accounts, characters, active subclasses, online counts, rankings, heroes, castles. Character rescue is unavailable. |
+| aCis (Interlude) | BCrypt $2a$ | Accounts, characters, rankings, heroes, castles, character rescue when validation passes. |
+| L2J Server (High Five) | SHA-1/Base64 | Accounts, characters, rankings, heroes, castles, character rescue when validation passes. |
+| L2J Mobius, Mobius Legacy, RUSaCis | According to the selected profile | Unified JSON engine; RUSaCis character rescue has been fixed. |
+
+Test your specific revision on an isolated database: registration, game-client sign-in, password changes and game operations. Rescue requires a transactional table, unique ID, ownership and offline checks.
+
 ## Driver Builder (Beta)
 
 If your build is not in the built-in list, open **Servers → Drivers** to create a custom LoginServer or GameServer JSON profile.
@@ -40,5 +51,5 @@ To deliver Web Inventory rewards, **install `kaev_reward_queue` into the GameSer
 
 Item names and icons, rankings, web inventory, rewards and character rescue depend on tables, drivers and sometimes external game-side handlers. A reward marked queued does **not** prove an item has been delivered in-game.
 
-[Upstream integration details](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/GAME_INTEGRATION.md) · [Reward queue contract](https://github.com/tkachikaev/KaevCMS/tree/main/integrations/reward-queue)
+[Upstream integration details](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/GAME_INTEGRATION.md) · [Reward queue contract](https://github.com/tkachikaev/KaevCMS/tree/main/integrations/reward-queue)
 

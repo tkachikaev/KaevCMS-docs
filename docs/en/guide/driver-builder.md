@@ -50,6 +50,20 @@ The LoginServer builder supports **seven formats**:
 
 Choose **the format your Java LoginServer actually uses**. You do not need to change the game's password algorithm for the CMS. Arbitrary algorithms or executable code in JSON are not supported.
 
+## Validate and apply a profile
+
+In 0.63.0 all drivers use one JSON engine. Existing connections with bundled identifiers continue working without reconfiguration. Schema validation does not write game data; missing required tables prevent application, while unavailable optional capabilities are reported separately.
+
+A verified profile is stored as an immutable snapshot. Revalidate and apply after changing JSON or credentials. If a GameServer shares the LoginServer connection, reapply its profile after changing those credentials.
+
+A read-only LoginServer profile needs no password column or format, but cannot create accounts or change passwords. Writes require a unique login index and a sufficiently long password column.
+
+## Related data and character rescue
+
+Rankings can read their primary numeric metric from related tables, including key/value records (EAV). Optional relations (`left`) retain characters without a matching record, required relations (`inner`) require exactly one match. Filters use AND and also apply to the player account area and character counts.
+
+Compatible JSON profiles support character rescue via validated direct coordinate and safety fields. Required related records disable this operation. [Details](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/CHARACTER_RESCUE.md).
+
 ## Import and export
 
 Profiles can be shared as JSON files. The export includes mapping rules, **not database hosts or connection credentials**.
@@ -64,4 +78,4 @@ Profiles can be shared as JSON files. The export includes mapping rules, **not d
 
 **In short:** owners of different Java builds can configure compatibility through JSON profiles themselves. Available features depend on each build's database structure.
 
-[Connecting game servers](/en/guide/game-servers) · [Import and export JSON](/en/guide/driver-json) · [Technical reference](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/UNIVERSAL_DRIVERS.md)
+[Connecting game servers](/en/guide/game-servers) · [Import and export JSON](/en/guide/driver-json) · [Technical reference](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/UNIVERSAL_DRIVERS.md)

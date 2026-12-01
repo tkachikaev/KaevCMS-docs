@@ -30,3 +30,5 @@ Import **does not switch an existing server connection**. Available features dep
 :::
 
 [Driver Builder (Beta)](/en/guide/driver-builder) · [Connect servers](/en/guide/game-servers)
+
+In 0.63.0 read-only LoginServer profiles can be imported without a password format or column. Older CMS versions may reject new keys for related tables and filters. Validate and explicitly apply the profile before use.

@@ -13,7 +13,7 @@
 - **[Ежедневные награды](/guide/daily-rewards)** — [как создать календарь](/guide/daily-rewards-calendar).
 - **[Форум](/guide/forum)** — [настройка разделов и прав](/guide/forum-settings), [темы оформления](/guide/forum-themes).
 - **[Комментарии к новостям](/guide/news-comments)** — [настройки](/guide/news-comments-settings) и [модерация](/guide/news-comments-moderation).
-- **[Голосование](/guide/voting)** — интеграция с KTreon и награды за голосование.
+- **[Голосование](/guide/voting)** — [провайдеры](/guide/voting-providers) → [KTreon](/guide/voting-ktreon), [награды](/guide/voting-rewards), [история и синхронизация](/guide/voting-history).
 - **[Техподдержка](/guide/support-tickets)** — [настройки](/guide/support-tickets-settings) и [работа с обращениями](/guide/support-tickets-requests).
 
 
@@ -42,5 +42,7 @@
 - [Комментарии к новостям — инструкция для администраторов](https://github.com/tkachikaev/KaevCMS/blob/main/modules/news-comments/docs/README.ru.md)
 - [Магазин — документация модуля](https://github.com/tkachikaev/KaevCMS/blob/main/docs/ru/SHOP.md)
 - [Реферальная система — документация модуля](https://github.com/tkachikaev/KaevCMS/blob/main/docs/ru/REFERRALS.md)
+
+- [Голосование — техническая инструкция](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/ru/VOTING.md)
 
 [Скачать KaevCMS](https://github.com/tkachikaev/KaevCMS/releases) · [Исходный код модулей](https://github.com/tkachikaev/KaevCMS/tree/main/modules)

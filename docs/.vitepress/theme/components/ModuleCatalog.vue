@@ -121,7 +121,6 @@ const modules = [
   },
   {
     id: 'voting', version: '0.6.0',
-    imageUrl: 'https://raw.githubusercontent.com/tkachikaev/KaevCMS/1edc29495a7a3a41de5a634b83a2976bb4fc3702/modules/voting/assets/module.webp',
     ru: {
       name: 'Голосование',
       description: 'Интеграция с KTreon: игроки получают настроенные награды за подтверждённые голосования в веб-инвентарь.',

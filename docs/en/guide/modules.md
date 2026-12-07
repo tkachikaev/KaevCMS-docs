@@ -13,7 +13,7 @@ Modules add features to your website and player accounts. This catalog includes 
 - **[Daily Rewards](/en/guide/daily-rewards)** — [create a calendar](/en/guide/daily-rewards-calendar).
 - **[Forum](/en/guide/forum)** — [sections and settings](/en/guide/forum-settings), [forum themes](/en/guide/forum-themes).
 - **[News Comments](/en/guide/news-comments)** — [settings](/en/guide/news-comments-settings) and [moderation](/en/guide/news-comments-moderation).
-- **[Voting](/en/guide/voting)** — KTreon integration and vote rewards.
+- **[Voting](/en/guide/voting)** — [providers](/en/guide/voting-providers) → [KTreon](/en/guide/voting-ktreon), [rewards](/en/guide/voting-rewards), [history and synchronization](/en/guide/voting-history).
 - **[Support Tickets](/en/guide/support-tickets)** — [settings](/en/guide/support-tickets-settings) and [managing requests](/en/guide/support-tickets-requests).
 
 
@@ -42,5 +42,7 @@ No separate license fee is charged for these modules. External payment provider 
 - [News Comments — administrator guide](https://github.com/tkachikaev/KaevCMS/blob/main/modules/news-comments/docs/README.en.md)
 - [Shop — technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/SHOP.md)
 - [Referrals — technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/main/docs/en/REFERRALS.md)
+
+- [Voting — technical guide](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/VOTING.md)
 
 [Download KaevCMS](https://github.com/tkachikaev/KaevCMS/releases) · [Module source code](https://github.com/tkachikaev/KaevCMS/tree/main/modules)

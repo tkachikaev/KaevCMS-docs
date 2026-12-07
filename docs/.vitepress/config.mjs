@@ -210,7 +210,18 @@ const ruSidebar = [
           },
           {
             "text": "Голосование",
-            "link": "/guide/voting"
+            "link": "/guide/voting",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "Провайдеры",
+                "link": "/guide/voting-providers",
+                "collapsed": true,
+                "items": [ { "text": "KTreon", "link": "/guide/voting-ktreon" } ]
+              },
+              { "text": "Награды", "link": "/guide/voting-rewards" },
+              { "text": "История и синхронизация", "link": "/guide/voting-history" }
+            ]
           },
           {
             "text": "Техподдержка",
@@ -456,7 +467,18 @@ const enSidebar = [
           },
           {
             "text": "Voting",
-            "link": "/en/guide/voting"
+            "link": "/en/guide/voting",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "Providers",
+                "link": "/en/guide/voting-providers",
+                "collapsed": true,
+                "items": [ { "text": "KTreon", "link": "/en/guide/voting-ktreon" } ]
+              },
+              { "text": "Rewards", "link": "/en/guide/voting-rewards" },
+              { "text": "History and synchronization", "link": "/en/guide/voting-history" }
+            ]
           },
           {
             "text": "Support Tickets",

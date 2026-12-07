@@ -1,41 +1,39 @@
+---
+title: "Voting — vote rewards in KaevCMS"
+description: "Configure voting providers, rewards and history in KaevCMS."
+---
+
 # Voting
 
-**Voting 0.6.0** requires KaevCMS **0.63.0** or newer and connects one [KTreon](https://ktreon.com) project. Players select a game account and server, vote through KTreon and receive configured items in Web Inventory.
+<img :src="$withBase('/modules/voting.webp')" alt="Voting module icon" width="72" height="72" />
 
-## Connect the provider
+The free **Voting module (0.6.0)** rewards players for voting for your project on [KTreon](https://ktreon.com). It requires KaevCMS **0.63.0** or later.
 
-1. Enable Voting under **Modules** and apply pending migrations. If upgrading an existing module, update its database first, especially before changing game account ownership.
-2. In KTreon, open **My projects → Project → Voting integration**, create a key with `vote-intents:create` and `vote-events:read` permissions. Copy the project ID and key (shown only once).
-3. Under **Voting → Providers → KTreon**, save the ID and key, enable the provider and test the connection. The HTTPS test reads an event without creating a vote or granting a reward.
-4. Under **Rewards**, select a game server, add up to 100 distinct items, enable the bundle and save.
-5. On a test installation, verify invitation creation, synchronization, reward delivery and event replay. Explicitly open player access in provider settings after testing.
+Players select a game account and server in their account area, open the voting invitation and receive items in Web Inventory after the vote event is processed. At most one reward bundle is granted per vote.
 
-The provider and player access are disabled by default. The Owner and Administrator manage settings; the Auditor has read-only access. The key is encrypted. Rotating a key for the same project is allowed; changing projects is blocked once integration history exists.
+## Getting started
 
-## Reward policy
+1. As site owner, open **Modules**, enable Voting and apply pending migrations.
+2. Connect [KTreon](/en/guide/voting-ktreon) and check the connection.
+3. Configure [rewards](/en/guide/voting-rewards) for game servers.
+4. On an isolated test installation, verify invitations, statuses and rewards, and ensure the scheduler works. Only then open player access in provider settings.
 
-| KTreon status | Reward |
-| --- | --- |
-| pending | Wait for confirmation by default; immediate rewards only if explicitly configured |
-| accepted | Grant once when conditions are met |
-| rejected / revoked | No new reward; previously granted items are retained |
+## [Providers](/en/guide/voting-providers)
 
-Votes made directly on KTreon without a CMS invitation do not earn rewards. Reward contents are captured on first event processing. Unlinking or relinking an account invalidates old invitations; previously granted items stay with the original user.
+<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
 
-## Synchronization and history
+**[KTreon](/en/guide/voting-ktreon)** — obtaining a project ID and API key, checking the connection and opening player access.
 
-The scheduler runs `kaevcms:voting-sync` every five minutes, up to 100 events per run; no separate worker is needed. To run it manually from the CMS root:
+## [Rewards](/en/guide/voting-rewards)
 
-```bash
-php artisan kaevcms:voting-sync --pages=1
-```
+Configure a separate bundle for each GameServer and the reward policy. Items enter Web Inventory; transfer to a character requires the [delivery mechanism](/en/guide/reward-delivery).
 
-The command processes up to 25 events and respects retry intervals. History shows vote status, recipient, server, result, reward reason and contents. Players see only their own history.
+## [History and synchronization](/en/guide/voting-history)
 
-Closing player access or disabling the provider stops new invitations, but existing invitations continue processing while the module remains enabled. Disabling the entire module stops synchronization.
+Check processed votes, recipients, reward reasons and synchronization status.
 
-## Missing rewards
+::: info
+Version 0.63.0 supports one KTreon project. Votes made directly on KTreon without a CMS invitation do not earn rewards.
+:::
 
-Check the status and reason in history, account availability, reward bundle and scheduler. For connection failures, verify the project ID, key permissions and HTTPS access to KTreon. For rate limits, wait until the retry time. Do not reset the cursor or grant a duplicate reward because of a synchronization delay. Keep consistent backups of the CMS database and delivery queue.
-
-[Full Voting guide](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/VOTING.md) · [Delivering items to the game](/en/guide/reward-delivery)
+[Technical module documentation](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/VOTING.md)

@@ -2,7 +2,15 @@
 
 The bilingual documentation website for [KaevCMS](https://github.com/tkachikaev/KaevCMS), an MIT-licensed Laravel CMS for Lineage II game server websites.
 
-**Site:** https://tkachikaev.github.io/KaevCMS-docs/ (after GitHub Pages activation).
+**Site:** https://tkachikaev.github.io/KaevCMS-docs/.
+
+## Included modules
+
+KaevCMS 0.63.0 includes nine free bundled modules: **Forum** (0.10.0, shared website accounts, topics, replies, search, moderation, notifications and themes), Donations, Shop, Referrals, Promo Codes, Daily Rewards, News Comments, Voting (KTreon) and Support Tickets. The Forum module requires CMS 0.61.0 or later and is included in the published 0.63.0 release; no separate forum engine is needed.
+
+- [Module catalog (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/modules.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/modules.html)
+- [Forum (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/forum.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/forum.html)
+- [Machine-readable documentation index](https://tkachikaev.github.io/KaevCMS-docs/llms.txt)
 
 ## Stack
 

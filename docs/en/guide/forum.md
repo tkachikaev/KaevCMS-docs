@@ -12,6 +12,10 @@ The **KaevCMS Forum** is a fully featured discussion space for your game server 
 **One account for the website and forum.** Players already signed in to KaevCMS can use the forum immediately. **No separate registration, password or forum profile is required**: their existing website identity, public name and avatar are reused.
 
 
+::: info Availability
+Forum 0.10.0 is included in the [published KaevCMS 0.63.0 release](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0) and requires CMS 0.61.0 or later. It is a free bundled module, not a separate forum engine.
+:::
+
 ## Enable the forum
 
 1. Sign in as the website **Owner** and open **Administration → Modules → Forum**.

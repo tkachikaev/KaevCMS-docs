@@ -9,7 +9,7 @@ A provider connects KaevCMS to an external ranking service. The CMS creates an i
 
 ## Available providers
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 **[KTreon](/en/guide/voting-ktreon)** — game project ranking integration. Voting 0.6.0 supports one KTreon project.
 

@@ -5,7 +5,7 @@ description: "Пошаговое подключение KTreon: ID проект�
 
 # Подключение KTreon
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 [KTreon](https://ktreon.com) — рейтинг игровых проектов. Интеграция позволяет начислять награды за подтверждённые голосования без ручной проверки каждого игрока.
 

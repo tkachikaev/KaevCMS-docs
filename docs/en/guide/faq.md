@@ -28,6 +28,10 @@ No. The CMS connects to game databases over separate connections. Game-side comp
 
 Yes, using an update package whose manifest explicitly supports your installed version. [Update procedure](/en/guide/updates).
 
+## Does KaevCMS have a built-in forum?
+
+Yes. Forum 0.10.0 is bundled with the published KaevCMS 0.63.0 release and requires CMS 0.61.0 or later. It is free, uses existing website accounts and supports topics, replies, search, notifications, moderation and themes. Enable it under Modules; no separate forum engine is needed. [Setup guide](/en/guide/forum).
+
 ## Does KaevCMS support payments?
 
 Payment providers may be under development. **Do not assume a provider is production-ready** until its full safe payment workflow is verified and included in an official release.

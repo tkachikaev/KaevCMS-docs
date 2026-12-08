@@ -5,7 +5,7 @@ description: "Настройка голосования, провайдеров,
 
 # Голосование
 
-<img :src="$withBase('/modules/voting.webp')" alt="Иконка модуля Голосование" width="72" height="72" />
+<img src="/modules/voting.webp" alt="Иконка модуля Голосование" width="72" height="72" />
 
 Модуль **«Голосование» (Voting 0.6.0)** позволяет награждать игроков за голоса за ваш проект на [KTreon](https://ktreon.com). Требуется KaevCMS **0.63.0** или новее. Модуль бесплатный.
 
@@ -20,7 +20,7 @@ description: "Настройка голосования, провайдеров,
 
 ## [Провайдеры](/guide/voting-providers)
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 **[KTreon](/guide/voting-ktreon)** — получение ID проекта и API-ключа, проверка подключения и открытие доступа.
 

@@ -12,8 +12,10 @@ Built with **Laravel 13**, **Livewire 4**, **PHP 8.3+** and **MySQL/MariaDB**, K
 | Player account | Website account, linked game accounts, characters, avatars and web inventory |
 | Game integration | Separate LoginServer/GameServer connections and [JSON Driver Builder (Beta)](/en/guide/driver-builder) |
 | Administration | Content management, server configuration, users, access roles and diagnostics |
-| Modules | Optional features such as Daily Rewards |
+| [Modules](/en/guide/modules) | Built-in [forum](/en/guide/forum), donations, shop, referrals, promo codes, daily rewards, news comments, [KTreon voting](/en/guide/voting), support tickets |
 | Operations | Notifications, audit logging, diagnostics and updates |
+
+**Built-in forum:** Forum 0.10.0 is included in the published 0.63.0 release. It supports shared sign-in, topics, replies, search, moderation, notifications and its own themes. No separate forum engine is required. [Setup guide](/en/guide/forum).
 
 **New (Beta):** administrators can configure drivers for MySQL/MariaDB Java builds and share profiles as JSON. [Learn how →](/en/guide/driver-builder)
 

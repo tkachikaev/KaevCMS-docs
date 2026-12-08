@@ -5,7 +5,7 @@ description: "Configure voting providers, rewards and history in KaevCMS."
 
 # Voting
 
-<img :src="$withBase('/modules/voting.webp')" alt="Voting module icon" width="72" height="72" />
+<img src="/modules/voting.webp" alt="Voting module icon" width="72" height="72" />
 
 The free **Voting module (0.6.0)** rewards players for voting for your project on [KTreon](https://ktreon.com). It requires KaevCMS **0.63.0** or later.
 
@@ -20,7 +20,7 @@ Players select a game account and server in their account area, open the voting 
 
 ## [Providers](/en/guide/voting-providers)
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 **[KTreon](/en/guide/voting-ktreon)** — obtaining a project ID and API key, checking the connection and opening player access.
 

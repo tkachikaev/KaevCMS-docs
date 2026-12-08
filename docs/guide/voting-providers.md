@@ -9,7 +9,7 @@ description: "Подключение провайдеров голосовани
 
 ## Доступные провайдеры
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 **[KTreon](/guide/voting-ktreon)** — интеграция с рейтингом игровых проектов. В Voting 0.6.0 доступен один проект KTreon.
 

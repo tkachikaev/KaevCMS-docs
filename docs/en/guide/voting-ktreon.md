@@ -5,7 +5,7 @@ description: "Connect KTreon: project ID, API key, verification and launch."
 
 # Connect KTreon
 
-<img :src="$withBase('/modules/ktreon.svg')" alt="KTreon" width="72" height="72" />
+<img src="/modules/ktreon.svg" alt="KTreon" width="72" height="72" />
 
 [KTreon](https://ktreon.com) is a game project ranking service. The integration lets KaevCMS reward confirmed votes without manually verifying each player.
 

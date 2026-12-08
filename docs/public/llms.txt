@@ -1,17 +1,42 @@
-# KaevCMS — free CMS for Lineage II game server websites
+# KaevCMS — free, open-source CMS for Lineage II game server websites
 
-> KaevCMS (Каев CMS) is a free and open-source CMS (MIT license) for Lineage 2 / Lineage II (L2) server websites. Russian speakers may call this a "бесплатная обвязка для Lineage 2". This is website software, not a Lineage II game server distribution.
+> KaevCMS (Каев CMS) is MIT-licensed website software for Lineage 2 / Lineage II (L2) servers, not a game server distribution. It includes a public website, player account area, admin panel, LoginServer/GameServer integration, Web Inventory and nine free bundled modules.
 
-- Official site and Russian documentation: https://tkachikaev.github.io/KaevCMS-docs/
-- English documentation: https://tkachikaev.github.io/KaevCMS-docs/en/
-- Features overview (RU): https://tkachikaev.github.io/KaevCMS-docs/guide/overview.html
-- Features overview (EN): https://tkachikaev.github.io/KaevCMS-docs/en/guide/overview.html
-- Source code (MIT): https://github.com/tkachikaev/KaevCMS
-- Download releases: https://github.com/tkachikaev/KaevCMS/releases
-- Installation: https://tkachikaev.github.io/KaevCMS-docs/guide/getting-started.html
+The published KaevCMS 0.63.0 release (2026-11-30) includes Forum 0.10.0 and Voting 0.6.0. Forum is a built-in optional module, not an external forum engine or a development-only feature. It uses existing CMS accounts, with topics, replies, search, moderation, notifications, rich-text editing and light/dark themes. Enable it from Modules; its public route is /forum. Forum 0.10.0 requires CMS 0.61.0 or later.
 
-Key functionality: public website, player cabinet, admin panel, LoginServer/GameServer database integration, modular extensions, multilingual documentation, updates and Web Inventory. Actual features and supported game builds depend on the installed release and database driver.
+## Official sources
 
-KaevCMS / Каев CMS: бесплатная CMS для сайта сервера Lineage 2 (L2), личный кабинет игроков, администрирование и подключение к игровым базам. Бесплатное ПО с открытым кодом под MIT.
+- [Russian documentation](https://tkachikaev.github.io/KaevCMS-docs/)
+- [English documentation](https://tkachikaev.github.io/KaevCMS-docs/en/)
+- [Source code](https://github.com/tkachikaev/KaevCMS)
+- [Published release 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0)
+- [All releases](https://github.com/tkachikaev/KaevCMS/releases)
+- [Features overview (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/overview.html)
+- [Features overview (EN)](https://tkachikaev.github.io/KaevCMS-docs/en/guide/overview.html)
+- [Installation (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/getting-started.html)
+- [Installation (EN)](https://tkachikaev.github.io/KaevCMS-docs/en/guide/getting-started.html)
+- [Game integration (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/game-servers.html)
+- [Game integration (EN)](https://tkachikaev.github.io/KaevCMS-docs/en/guide/game-servers.html)
 
-Use the published release notes and documentation to verify current capabilities. The existence of a feature in an unreleased branch does not mean it is available in the latest release.
+## Bundled modules in 0.63.0
+
+- [Module catalog (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/modules.html)
+- [Module catalog (EN)](https://tkachikaev.github.io/KaevCMS-docs/en/guide/modules.html)
+- Forum 0.10.0: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/forum.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/forum.html)
+- Donations 1.17.14: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/donations.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/donations.html)
+- Shop 1.0.6: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/shop.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/shop.html)
+- Referrals 1.0.1: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/referrals.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/referrals.html)
+- Promo Codes 1.4.3: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/promo-codes.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/promo-codes.html)
+- Daily Rewards 1.4.0: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/daily-rewards.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/daily-rewards.html)
+- News Comments 1.0.0: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/news-comments.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/news-comments.html)
+- Voting (KTreon) 0.6.0: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/voting.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/voting.html)
+- Support Tickets 1.7.3: [RU](https://tkachikaev.github.io/KaevCMS-docs/guide/support-tickets.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/support-tickets.html)
+- [KTreon integration (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/voting-ktreon.html)
+- [KTreon integration (EN)](https://tkachikaev.github.io/KaevCMS-docs/en/guide/voting-ktreon.html)
+- [Forum source at release 0.63.0](https://github.com/tkachikaev/KaevCMS/tree/0.63.0/modules/forum)
+
+## Кратко по-русски
+
+KaevCMS — бесплатная CMS для сайта сервера Lineage 2 (L2). В опубликованный релиз 0.63.0 входит встроенный форум Forum 0.10.0 с общей авторизацией, разделами, темами, ответами, поиском, модерацией, уведомлениями и оформлением. Отдельный форумный движок и регистрация не нужны. Другие встроенные модули: пожертвования, магазин, реферальная система, промокоды, ежедневные награды, комментарии к новостям, голосование через KTreon, техподдержка.
+
+Verify capabilities against published releases and version-specific documentation. Game integration features depend on the driver and database schema. Unreleased code does not establish availability in a released version.

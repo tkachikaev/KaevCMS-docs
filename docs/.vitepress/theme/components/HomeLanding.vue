@@ -140,7 +140,7 @@ const telegram = 'https://t.me/KaevCMSGroup'
           <div class="kaev-home__community" :aria-label="isEnglish ? 'Support and community' : 'Ошибки и сообщество'">
             <span class="kaev-home__community-title">{{ content.contactTitle }}</span>
             <a class="kaev-home__community-link" :href="issues" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-9" /><path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" /><path d="M14.12 3.88 16 2" /><path d="M21 21a4 4 0 0 0-3.81-4" /><path d="M21 5a4 4 0 0 1-3.55 3.97" /><path d="M22 13h-4" /><path d="M3 21a4 4 0 0 1 3.81-4" /><path d="M3 5a4 4 0 0 0 3.55 3.97" /><path d="M6 13H2" /><path d="m8 2 1.88 1.88" /><path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /></svg>
               {{ content.reportBug }}
               <span aria-hidden="true">↗</span>
             </a>

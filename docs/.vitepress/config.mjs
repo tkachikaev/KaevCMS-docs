@@ -9,7 +9,7 @@ const siteUrl = 'https://tkachikaev.github.io/KaevCMS-docs/'
 const issueTracker = source + '/issues/'
 const telegramGroup = 'https://t.me/KaevCMSGroup'
 const telegramIcon = readFileSync(resolve('docs/public/images/social/telegram.svg'), 'utf8')
-const issueIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>'
+const issueIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="fill:none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9" /><path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" /><path d="M14.12 3.88 16 2" /><path d="M21 21a4 4 0 0 0-3.81-4" /><path d="M21 5a4 4 0 0 1-3.55 3.97" /><path d="M22 13h-4" /><path d="M3 21a4 4 0 0 1 3.81-4" /><path d="M3 5a4 4 0 0 0 3.55 3.97" /><path d="M6 13H2" /><path d="m8 2 1.88 1.88" /><path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /></svg>'
 const releaseLabel = r => `${r.tag} (${r.date.slice(8, 10)}.${r.date.slice(5, 7)}.${r.date.slice(0, 4)})`
 const ruReleaseSidebar=[{text:'Версии KaevCMS',items:[{text:'Все релизы',link:'/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/releases/'+r.slug}))]}]
 const enReleaseSidebar=[{text:'KaevCMS versions',items:[{text:'All releases',link:'/en/releases/'},...releases.map(r=>({text:releaseLabel(r),link:'/en/releases/'+r.slug}))]}]

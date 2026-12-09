@@ -44,3 +44,7 @@ KaevCMS использует **Laravel 13**, **Livewire 4**, **PHP 8.3+**, **MyS
 ## Возможности версии 0.63.0
 
 Единый JSON-движок драйверов, поддержка Lucera 2, aCis и L2J Server, управление игровыми аккаунтами с историей владения, Voting с KTreon и обновлённый редактор форума. [Релиз 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0).
+
+## Возможности версии 0.64.0
+
+[ENOT.io (Альфа)](/guide/donations-enot), [бонусы пополнения](/guide/donations-bonuses), [управление веб-инвентарём](/guide/web-inventory), [публичный API онлайна](/guide/server-online), опциональный TLS внешних игровых БД с проверкой подлинности сервера и обновления безопасности Laravel/Symfony. [Релиз 0.64.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.64.0).

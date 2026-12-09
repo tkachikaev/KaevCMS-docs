@@ -44,3 +44,7 @@ This site is an accessible introduction. More advanced procedures link back to t
 ## Features in 0.63.0
 
 Unified JSON driver engine, Lucera 2, aCis and L2J Server support, game account management with ownership history, Voting with KTreon and the improved forum editor. [Release 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0).
+
+## Features in 0.64.0
+
+[ENOT.io (Alpha)](/en/guide/donations-enot), [top-up bonuses](/en/guide/donations-bonuses), [user Web Inventory administration](/en/guide/web-inventory), [public online API](/en/guide/server-online), optional verified TLS for external game databases and Laravel/Symfony security updates. [Release 0.64.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.64.0).

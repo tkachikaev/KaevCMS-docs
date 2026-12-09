@@ -14,3 +14,10 @@ These guides cover installing and configuring KaevCMS. **The left-hand documenta
 - [Updates](/en/guide/updates) and [troubleshooting](/en/guide/troubleshooting).
 
 The [module catalog](/en/guide/modules) still provides visual cards, while the left navigation lists all module guides.
+
+## New in 0.64.0
+
+- [ENOT.io](/en/guide/donations-enot) and [top-up bonuses](/en/guide/donations-bonuses).
+- [Web Inventory administration](/en/guide/web-inventory).
+- [Public online API](/en/guide/server-online) and [external database TLS](/en/guide/game-servers).
+- [Updating to 0.64.0](/en/guide/updates).

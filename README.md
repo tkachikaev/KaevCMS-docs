@@ -6,7 +6,7 @@ The bilingual documentation website for [KaevCMS](https://github.com/tkachikaev/
 
 ## Included modules
 
-KaevCMS 0.63.0 includes nine free bundled modules: **Forum** (0.10.0, shared website accounts, topics, replies, search, moderation, notifications and themes), Donations, Shop, Referrals, Promo Codes, Daily Rewards, News Comments, Voting (KTreon) and Support Tickets. The Forum module requires CMS 0.61.0 or later and is included in the published 0.63.0 release; no separate forum engine is needed.
+KaevCMS 0.64.0 includes nine free bundled modules: **Forum** (0.10.0, shared website accounts, topics, replies, search, moderation, notifications and themes), Donations, Shop, Referrals, Promo Codes, Daily Rewards, News Comments, Voting (KTreon) and Support Tickets. The Forum module requires CMS 0.61.0 or later and is included in the published 0.64.0 release; no separate forum engine is needed.
 
 - [Module catalog (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/modules.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/modules.html)
 - [Forum (RU)](https://tkachikaev.github.io/KaevCMS-docs/guide/forum.html) · [EN](https://tkachikaev.github.io/KaevCMS-docs/en/guide/forum.html)
@@ -49,7 +49,7 @@ docs/
 └── public/brand/              # SVG mark
 ~~~
 
-For a new article, add both RU and EN copies and update their corresponding sidebar entries in config.mjs. Check that all claims correspond to **released** KaevCMS behavior. Current documentation baseline: KaevCMS 0.63.0 ([release notes](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0)). Later functionality must be reviewed against its own release.
+For a new article, add both RU and EN copies and update their corresponding sidebar entries in config.mjs. Check that all claims correspond to **released** KaevCMS behavior. Current documentation baseline: KaevCMS 0.64.0 ([release notes](https://github.com/tkachikaev/KaevCMS/releases/tag/0.64.0)). Later functionality must be reviewed against its own release.
 
 ## Reference material
 

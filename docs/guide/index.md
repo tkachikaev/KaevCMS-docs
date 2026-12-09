@@ -14,3 +14,10 @@
 - [Обновления](/guide/updates) и [решение проблем](/guide/troubleshooting).
 
 Карточки модулей остаются в [каталоге](/guide/modules), но все инструкции доступны и через левое меню.
+
+## Новое в 0.64.0
+
+- [ENOT.io](/guide/donations-enot) и [бонусы за пополнение](/guide/donations-bonuses).
+- [Управление веб-инвентарём](/guide/web-inventory).
+- [API онлайна](/guide/server-online) и [TLS внешних игровых БД](/guide/game-servers).
+- [Обновление до 0.64.0](/guide/updates).

@@ -11,16 +11,16 @@ const labels = computed(() => ru.value
 
 const modules = [
   {
-    id: 'donations', version: '1.17.14',
+    id: 'donations', version: '1.17.21',
     ru: {
       name: 'Пожертвования',
-      description: 'Игрок пополняет баланс монет через подключённую платёжную систему. Монеты также можно обменивать на игровые предметы через веб-инвентарь.',
+      description: 'Пополнение кошелька через ЮMoney, FreeKassa, PayPal и ENOT.io (Альфа), бонусы по сумме и валюте, обмен монет на игровые предметы.',
       example: 'Подключать платёжные системы и обменивать монеты на награды.',
       short: 'Пополнение монет и обмен на предметы'
     },
     en: {
       name: 'Donations',
-      description: 'Players top up their coin balance through a configured payment provider. Coins can also be exchanged for game items through Web Inventory.',
+      description: 'Wallet top-ups via YooMoney, FreeKassa, PayPal and ENOT.io (Alpha), amount- and currency-based bonuses and game item exchange.',
       example: 'Connect payment providers and let players exchange coins for rewards.',
       short: 'Coin top-ups and item exchange'
     }

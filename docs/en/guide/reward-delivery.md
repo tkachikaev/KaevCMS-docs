@@ -9,6 +9,10 @@ KaevCMS lets players send rewards from their **Web Inventory** to in-game charac
 
 To enable this feature, the administrator must **install the table once in the GameServer database**.
 
+::: tip Administrative grants
+To add or withdraw items in a user's Web Inventory, see [Managing Web Inventory](/en/guide/web-inventory). The reward queue is only needed for sending items to a character.
+:::
+
 ## Install the reward queue
 
 1. **Download** [`install.sql`](https://github.com/tkachikaev/KaevCMS/blob/main/integrations/reward-queue/install.sql) from the `integrations/reward-queue` folder in the KaevCMS repository.

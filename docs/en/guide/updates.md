@@ -11,11 +11,15 @@ Update workflows depend on your deployment type and the package format. **Do not
 5. Test the upgrade in staging if possible.
 6. Validate SHA-256 against the published checksum.
 
-## Upgrading to 0.63.0
+## Upgrading to 0.64.0
 
-[Release 0.63.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.63.0) includes full VDS and shared-hosting packages and the cumulative package `KaevCMS-cumulative-update-0.42.4-0.61.0-to-0.63.0.zip`. Verify your installed version against the archive manifest, not just its filename.
+[Release 0.64.0](https://github.com/tkachikaev/KaevCMS/releases/tag/0.64.0) provides full VPS and shared-hosting packages and `KaevCMS-cumulative-update-0.42.4-0.63.0-to-0.64.0.zip`. Verify the supported range in the archive manifest.
 
-After upgrading, apply pending CMS and installed-module migrations (including Voting if installed). Check game server connections, the game account catalogue and forum operation. Custom forum themes now live in `storage/app/forum-themes`; back up old custom themes before upgrading and verify their availability afterwards.
+After updating, apply pending CMS migrations and, under **Modules**, pending updates for installed modules, including Donations 1.17.21 and Voting where applicable. Check existing game connections, wallet and payment history, inventory and forum. Before enabling ENOT.io or bonuses, follow their [setup guides](/en/guide/donations). Existing game database connections remain unchanged unless you configure [TLS](/en/guide/game-servers).
+
+The release includes Laravel 13.44.1, Symfony security updates and related locked dependencies. Use the supplied lockfile; do not run composer update on production. GitHub Actions Quality for the product is manual-only.
+
+If upgrading from before 0.63.0, also back up custom forum themes and verify their availability under `storage/app/forum-themes` after updating.
 
 ## Installing and verifying the VDS Update Agent
 

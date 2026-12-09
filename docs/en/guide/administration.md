@@ -38,6 +38,10 @@ Linking requires a verifiable game account, a unique login index and compatible 
 
 For HTTP 429, wait for the rate-limit interval to expire: catalogue reads, owner lookup and saves have separate limits. Follow the [technical administration rules](https://github.com/tkachikaev/KaevCMS/blob/0.63.0/docs/en/ADMINISTRATION.md#game-accounts) for uncertain writes and reward queue recovery.
 
+## User Web Inventory
+
+[Manage user items](/en/guide/web-inventory): search by name or ID, grant and withdraw quantities and review operation history. This does not write directly to the game database.
+
 ## Social sign-in
 
 See the **[social sign-in guide](/en/guide/social-auth)** to configure Google, Yandex ID, VK ID, Telegram, Discord and Facebook and learn how existing players link accounts. Each provider is configured and enabled independently.

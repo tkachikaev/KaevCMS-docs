@@ -43,6 +43,24 @@ Profiles can be shared with other administrators without database passwords or h
 Do not expose MySQL to the entire internet. Prefer a private network, firewall restrictions and dedicated database credentials.
 :::
 
+## TLS for external game databases
+
+Available since 0.64.0. TLS is optional and separate from website HTTPS and driver mappings.
+
+1. Obtain the database server's trusted CA certificate or CA bundle in PEM format (`.pem` or `.crt`).
+2. On the CMS host put it in the private directory `storage/app/database-ca` (create it if needed). PHP must be able to read it; only trusted operators should be able to change it. Never copy the database server's private key.
+3. In the LoginServer or separate GameServer database settings, enter only the CA filename (e.g. `mysql-ca.pem`) in **Database TLS CA certificate**. Do not enter a URL or full path.
+4. Use the database DNS name or IP covered by the certificate, not a local Unix socket or localhost. PDO MySQL with mysqlnd and OpenSSL is required.
+5. Check the connection, save, and re-apply/verify the JSON profile if required.
+
+A GameServer using the LoginServer connection inherits its TLS setting. An empty CA field disables TLS. With TLS configured, CMS always verifies server identity and the negotiated cipher; there is no fallback to plaintext. Require SSL on the database server as well (for example `REQUIRE SSL` for the CMS account), restrict network access and back up CA files separately.
+
+For a custom private CA directory, the server operator may set `EXTERNAL_DB_TLS_CA_DIRECTORY` in .env and refresh the configuration cache. Do not place CA files under the public web root. If TLS verification fails, correct the CA or host instead of bypassing validation.
+
+## Public online API
+
+[Configure online integration](/en/guide/server-online) for KTreon and other aggregators.
+
 ## Delivering items to the game
 
 To deliver Web Inventory rewards, **install `kaev_reward_queue` into the GameServer database and configure a GameServer-side consumer**. See **[Delivering items to the game](/en/guide/reward-delivery)** for step-by-step instructions.

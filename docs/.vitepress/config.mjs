@@ -112,6 +112,14 @@ const ruSidebar = [
             ]
           },
           {
+            "text": "API онлайна",
+            "link": "/guide/server-online"
+          },
+          {
+            "text": "Веб-инвентарь",
+            "link": "/guide/web-inventory"
+          },
+          {
             "text": "Передача предметов",
             "link": "/guide/reward-delivery"
           }
@@ -143,8 +151,16 @@ const ruSidebar = [
                   {
                     "text": "PayPal",
                     "link": "/guide/donations-paypal"
+                  },
+                  {
+                    "text": "ENOT.io",
+                    "link": "/guide/donations-enot"
                   }
                 ]
+              },
+              {
+                "text": "Бонусы за пополнение",
+                "link": "/guide/donations-bonuses"
               },
               {
                 "text": "Перевод монет в игру",
@@ -369,6 +385,14 @@ const enSidebar = [
             ]
           },
           {
+            "text": "Public online API",
+            "link": "/en/guide/server-online"
+          },
+          {
+            "text": "Web Inventory",
+            "link": "/en/guide/web-inventory"
+          },
+          {
             "text": "Item delivery",
             "link": "/en/guide/reward-delivery"
           }
@@ -400,8 +424,16 @@ const enSidebar = [
                   {
                     "text": "PayPal",
                     "link": "/en/guide/donations-paypal"
+                  },
+                  {
+                    "text": "ENOT.io",
+                    "link": "/en/guide/donations-enot"
                   }
                 ]
+              },
+              {
+                "text": "Top-up bonuses",
+                "link": "/en/guide/donations-bonuses"
               },
               {
                 "text": "Coin exchange",

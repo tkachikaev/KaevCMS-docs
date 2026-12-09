@@ -13,7 +13,7 @@ Coins can also be exchanged for game items through **Web Inventory**.
 
 1. Enable **Donations** in the administration panel.
 2. Set the coin price under **Currencies and prices**.
-3. Open **Payment systems**, configure your provider and click **Test**.
+3. Apply pending Donations database updates and configure your provider under **Payment systems**. Follow its test guide.
 4. Verify the full flow with a controlled payment before opening checkout to players.
 
 ## [Payment providers](/en/guide/donations-providers)
@@ -21,10 +21,15 @@ Coins can also be exchanged for game items through **Web Inventory**.
 - **[YooMoney](/en/guide/donations-yoomoney)** — wallet credentials and notification setup.
 - **[FreeKassa](/en/guide/donations-freekassa)** — shop setup, Test and Live modes.
 - **[PayPal](/en/guide/donations-paypal)** — PayPal Business and Sandbox testing.
+- **[ENOT.io](/en/guide/donations-enot)** — shop credentials, connection check and real test invoices.
 
 ::: info
-FreeKassa and PayPal availability depends on your installed KaevCMS version. Both are marked **Alpha** in the current source and require a controlled payment before production use.
+FreeKassa, PayPal and ENOT.io are available in 0.64.0. Alpha integrations require a controlled payment before public use.
 :::
+
+## [Top-up bonuses](/en/guide/donations-bonuses)
+
+Configure percentage thresholds per currency. The bonus is fixed when an order is created and credited only after verified payment.
 
 ## [Exchange coins for game items](/en/guide/donations-exchange)
 

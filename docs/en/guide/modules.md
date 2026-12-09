@@ -2,11 +2,11 @@
 
 **Choose a module in the left-hand tree.** Click its name for the overview or the arrow to expand its documentation. The cards below provide an alternative way to browse.
 
-Modules add features to your website and player accounts. This catalog includes the bundled KaevCMS modules, including Voting in version 0.63.0. Each module is free and available in the official repository.
+Modules add features to your website and player accounts. This catalog includes the bundled KaevCMS modules, in version 0.64.0, including Voting. Each module is free and available in the official repository.
 
 ## Module documentation
 
-- **[Donations](/en/guide/donations)** — [Providers](/en/guide/donations-providers) → [YooMoney](/en/guide/donations-yoomoney), [coin exchange](/en/guide/donations-exchange).
+- **[Donations](/en/guide/donations)** — [providers](/en/guide/donations-providers), [ENOT.io](/en/guide/donations-enot), [top-up bonuses](/en/guide/donations-bonuses), [coin exchange](/en/guide/donations-exchange).
 - **[Shop](/en/guide/shop)** — [create sections and products](/en/guide/shop-products).
 - **[Referrals](/en/guide/referrals)** — [configure level rewards](/en/guide/referrals-rewards).
 - **[Promo Codes](/en/guide/promo-codes)** — [create a code](/en/guide/promo-codes-create).

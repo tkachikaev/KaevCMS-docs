@@ -22,9 +22,14 @@ description: "Как работают кошелёк, платёжные сис�
 - **[FreeKassa](/guide/donations-freekassa)** — магазин, тестовый и боевой режимы.
 - **[PayPal](/guide/donations-paypal)** — PayPal Business и Sandbox-проверка.
 - **[ENOT.io](/guide/donations-enot)** — реквизиты кассы, проверка подключения и реальные тестовые счета.
+- **[LAVA Business](/guide/donations-lava)** — RUB.
+- **[PrimePayments](/guide/donations-primepayments)** — RUB, USD, EUR, UAH.
+- **[Pally](/guide/donations-pally)** — RUB, USD, EUR.
+- **[Antilopay](/guide/donations-antilopay)** — RUB.
+- **[BetaTransfer](/guide/donations-betatransfer)** — валюты CMS, доступные мерчанту.
 
 ::: info
-FreeKassa, PayPal и ENOT.io доступны в 0.64.0. Для интеграций с пометкой «Альфа» рекомендуется контрольная оплата; это не обязательная блокировка включения.
+ЮMoney, FreeKassa, PayPal и ENOT.io доступны в 0.64.0. Пять новых провайдеров требуют 0.64.1 (Donations 1.17.22); используйте их после установки этой версии и обновления модуля. Для интеграций с пометкой «Альфа» рекомендуется контрольная оплата; это не обязательная блокировка включения.
 :::
 
 ## [Бонусы за пополнение](/guide/donations-bonuses)

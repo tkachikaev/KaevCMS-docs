@@ -155,6 +155,26 @@ const ruSidebar = [
                   {
                     "text": "ENOT.io",
                     "link": "/guide/donations-enot"
+                  },
+                  {
+                    "text": "LAVA Business",
+                    "link": "/guide/donations-lava"
+                  },
+                  {
+                    "text": "PrimePayments",
+                    "link": "/guide/donations-primepayments"
+                  },
+                  {
+                    "text": "Pally",
+                    "link": "/guide/donations-pally"
+                  },
+                  {
+                    "text": "Antilopay",
+                    "link": "/guide/donations-antilopay"
+                  },
+                  {
+                    "text": "BetaTransfer",
+                    "link": "/guide/donations-betatransfer"
                   }
                 ]
               },
@@ -428,6 +448,26 @@ const enSidebar = [
                   {
                     "text": "ENOT.io",
                     "link": "/en/guide/donations-enot"
+                  },
+                  {
+                    "text": "LAVA Business",
+                    "link": "/en/guide/donations-lava"
+                  },
+                  {
+                    "text": "PrimePayments",
+                    "link": "/en/guide/donations-primepayments"
+                  },
+                  {
+                    "text": "Pally",
+                    "link": "/en/guide/donations-pally"
+                  },
+                  {
+                    "text": "Antilopay",
+                    "link": "/en/guide/donations-antilopay"
+                  },
+                  {
+                    "text": "BetaTransfer",
+                    "link": "/en/guide/donations-betatransfer"
                   }
                 ]
               },

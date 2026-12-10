@@ -22,9 +22,14 @@ Coins can also be exchanged for game items through **Web Inventory**.
 - **[FreeKassa](/en/guide/donations-freekassa)** — shop setup, Test and Live modes.
 - **[PayPal](/en/guide/donations-paypal)** — PayPal Business and Sandbox testing.
 - **[ENOT.io](/en/guide/donations-enot)** — shop credentials, connection check and real test invoices.
+- **[LAVA Business](/en/guide/donations-lava)** — RUB.
+- **[PrimePayments](/en/guide/donations-primepayments)** — RUB, USD, EUR, UAH.
+- **[Pally](/en/guide/donations-pally)** — RUB, USD, EUR.
+- **[Antilopay](/en/guide/donations-antilopay)** — RUB.
+- **[BetaTransfer](/en/guide/donations-betatransfer)** — merchant-supported CMS currencies.
 
 ::: info
-FreeKassa, PayPal and ENOT.io are available in 0.64.0. A controlled payment is recommended for Alpha integrations, not a mandatory activation gate.
+YooMoney, FreeKassa, PayPal and ENOT.io are available in 0.64.0. The five additional providers require 0.64.1 (Donations 1.17.22); use them after installing that version and applying the module update. A controlled payment is recommended for Alpha integrations, not a mandatory activation gate.
 :::
 
 ## [Top-up bonuses](/en/guide/donations-bonuses)

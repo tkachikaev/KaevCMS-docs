@@ -8,7 +8,7 @@ description: "Configure ENOT.io, check the connection and test payments."
 Available since KaevCMS 0.64.0 (Donations 1.17.21).
 
 ::: warning Alpha
-Real-payment acceptance is not complete. Leave the provider disabled until you have verified credentials, notifications and a controlled payment.
+Real-payment acceptance is not complete. Verify credentials and notifications; a controlled payment is recommended but optional.
 :::
 
 ## 1. Configure the shop
@@ -39,7 +39,7 @@ This is a real merchant invoice, not Sandbox. Paid funds reach the merchant; no 
 
 ## 4. Enable payments
 
-A public HTTPS website, production mode with debugging disabled, MySQL/MariaDB, current Donations database schema, valid credentials and active currency prices are required. Once tests are satisfactory, switch on **Accept payments through ENOT.io** and save. Check the payment availability shown by KaevCMS. Verify a small actual player top-up before inviting players to pay; check the order, currency and wallet credit (including any configured [bonus](/en/guide/donations-bonuses)).
+A public HTTPS website, production mode with debugging disabled, MySQL/MariaDB, current Donations database schema, valid credentials and active currency prices are required. After configuration, switch on **Accept payments through ENOT.io** and save. Check the payment availability shown by KaevCMS. A small actual player top-up is recommended before inviting players to pay; check the order, currency and wallet credit (including any configured [bonus](/en/guide/donations-bonuses)).
 
 ## Troubleshooting
 

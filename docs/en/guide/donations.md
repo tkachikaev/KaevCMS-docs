@@ -13,8 +13,8 @@ Coins can also be exchanged for game items through **Web Inventory**.
 
 1. Enable **Donations** in the administration panel.
 2. Set the coin price under **Currencies and prices**.
-3. Apply pending Donations database updates and configure your provider under **Payment systems**. Follow its test guide.
-4. Verify the full flow with a controlled payment before opening checkout to players.
+3. Apply pending Donations database updates and configure your provider under **Payment systems**. Optionally follow its test guide.
+4. A controlled payment is recommended before opening checkout to players.
 
 ## [Payment providers](/en/guide/donations-providers)
 
@@ -24,7 +24,7 @@ Coins can also be exchanged for game items through **Web Inventory**.
 - **[ENOT.io](/en/guide/donations-enot)** — shop credentials, connection check and real test invoices.
 
 ::: info
-FreeKassa, PayPal and ENOT.io are available in 0.64.0. Alpha integrations require a controlled payment before public use.
+FreeKassa, PayPal and ENOT.io are available in 0.64.0. A controlled payment is recommended for Alpha integrations, not a mandatory activation gate.
 :::
 
 ## [Top-up bonuses](/en/guide/donations-bonuses)

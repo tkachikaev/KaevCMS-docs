@@ -12,7 +12,7 @@ A **provider** processes a player's purchase of KaevCMS wallet coins. Coins are 
 1. Enable **Donations** and set coin prices under **Currencies and prices**.
 2. Open **Donations → Payment systems**, select a provider and click **Configure**.
 3. Copy the **Notification address** (the **Copy** button) into the provider's account, then enter the credentials.
-4. Save the credentials and follow the provider-specific test guide before switching on **Accept payments**.
+4. Save the credentials, optionally follow the provider-specific test guide, and switch on **Accept payments**.
 
 Switching a provider on is the only switch you need: KaevCMS opens payments to players when the site is ready, otherwise it says what is missing. Each provider is switched on and off independently, so you can run one or several at once. To close everything at once, disable the **Donations** module.
 
@@ -30,7 +30,7 @@ ENOT.io uses a separate **Check connection** button and a real administrator tes
 - **[ENOT.io](/en/guide/donations-enot)** — shop keys, connection check, real test payment and reconciliation.
 
 ::: warning
-FreeKassa, PayPal and ENOT.io are included in 0.64.0. For Alpha integrations, verify settings, notifications and a controlled live transaction before accepting public payments.
+FreeKassa, PayPal and ENOT.io are included in 0.64.0. For Alpha integrations, verify settings and notifications. A controlled live transaction is recommended but is not a mandatory activation gate.
 :::
 
 [Back to Donations](/en/guide/donations).
